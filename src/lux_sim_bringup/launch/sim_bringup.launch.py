@@ -33,22 +33,26 @@ def generate_launch_description():
 
     enable_foxglove = LaunchConfiguration('foxglove', default='true')
 
-    # 1. Headless Gazebo Harmonic with Mesa llvmpipe software rendering.
-    # Pass software-GL env vars ONLY to gz (after xvfb-run), matching verified glxinfo behavior.
+    # 1. Headless Gazebo Harmonic with Mesa swrast/llvmpipe software rendering.
+    # MESA_LOADER_DRIVER_OVERRIDE=swrast bypasses Mesa 25's Zink probe cleanly.
     gz_env = []
     if shutil.which('xvfb-run'):
         gz_cmd = [
             'xvfb-run', '-a', '-s', '-screen 0 1280x720x24 +extension GLX +render -noreset',
             'env',
+            'MESA_LOADER_DRIVER_OVERRIDE=swrast',
             'GALLIUM_DRIVER=llvmpipe',
             'LIBGL_ALWAYS_SOFTWARE=1',
+            'VK_DRIVER_FILES=/usr/share/vulkan/icd.d/lvp_icd.json',
             'gz', 'sim', '-r', '-s', world_file,
         ]
     else:
         gz_env = [
             SetEnvironmentVariable('DISPLAY', ''),
+            SetEnvironmentVariable('MESA_LOADER_DRIVER_OVERRIDE', 'swrast'),
             SetEnvironmentVariable('GALLIUM_DRIVER', 'llvmpipe'),
             SetEnvironmentVariable('LIBGL_ALWAYS_SOFTWARE', '1'),
+            SetEnvironmentVariable('VK_DRIVER_FILES', '/usr/share/vulkan/icd.d/lvp_icd.json'),
             SetEnvironmentVariable('EGL_PLATFORM', 'surfaceless'),
         ]
         gz_cmd = ['gz', 'sim', '-r', '-s', '--headless-rendering', world_file]
