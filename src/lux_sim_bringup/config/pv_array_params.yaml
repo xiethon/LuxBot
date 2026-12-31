@@ -1,0 +1,30 @@
+# Shared single source of truth for both Gazebo SDF and Foxglove 3D Markers.
+# Keep tilt_deg = 0.0 for Phase 1 flat-table validation; change to 20.0 later for slope testing.
+
+world:
+  name: solar_farm
+  origin_lat: 36.402150
+  origin_lon: 94.903210
+  origin_alt: 2810.5
+
+pv_array:
+  tilt_deg: 0.0
+  table_height_m: 1.20
+  rows: 4                  # along Y axis (4 * 1.10 + 3 * 0.04 = 4.52 m wide)
+  cols: 6                  # along X axis (6 * 2.20 + 5 * 0.04 = 13.40 m long)
+  panel_length_m: 2.20     # along X
+  panel_width_m: 1.10      # along Y
+  panel_thickness_m: 0.04
+  frame_border_m: 0.04     # visible silver aluminum frame width
+  gap_m: 0.04              # 4 cm inter-panel gap
+  start_x_m: -1.10         # panel col 0 left edge (robot spawns cleanly at x=0, y=0)
+
+obstacles:
+  - name: debris_01
+    x: 4.50
+    y: 0.80
+    size: [0.22, 0.18, 0.10]
+  - name: debris_02
+    x: 8.20
+    y: -0.90
+    size: [0.25, 0.20, 0.12]

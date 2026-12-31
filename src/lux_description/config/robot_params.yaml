@@ -1,1 +1,19 @@
-# Placeholder config directory for sensor extrinsics and robot parameters.
+# LuxBot nominal geometry & sensor extrinsics (meters / radians)
+chassis:
+  length_m: 0.84
+  width_m: 0.66
+  height_m: 0.16
+  wheel_radius_m: 0.09
+  wheel_separation_m: 0.74
+  brush_width_m: 0.82
+
+rtk:
+  main_antenna_xyz: [0.30, 0.0, 0.40]
+  aux_antenna_xyz: [-0.30, 0.0, 0.40]
+  baseline_m: 0.60
+
+cameras:
+  front_xyz: [0.43, 0.0, 0.34]
+  front_pitch_rad: 0.61
+  rear_xyz: [-0.43, 0.0, 0.34]
+  rear_pitch_rad: 0.61

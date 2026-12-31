@@ -1,0 +1,130 @@
+{
+  "configById": {
+    "3D!lux_3d": {
+      "cameraState": {
+        "perspective": true,
+        "distance": 12.0,
+        "phi": 60.0,
+        "thetaOffset": 45.0,
+        "targetOffset": [4.0, 0.0, 1.2],
+        "target": [0.0, 0.0, 0.0],
+        "targetOrientation": [0.0, 0.0, 0.0, 1.0],
+        "fovy": 45.0,
+        "near": 0.1,
+        "far": 200.0
+      },
+      "followMode": "follow-pose",
+      "followTf": "map",
+      "scene": {
+        "transforms": {
+          "showLabel": true,
+          "axisScale": 0.4
+        }
+      },
+      "layers": {
+        "grid": {
+          "visible": true,
+          "frameLocked": true,
+          "label": "Grid",
+          "instanceId": "grid",
+          "layerId": "foxglove.Grid",
+          "size": 30,
+          "divisions": 30,
+          "position": [0, 0, 0],
+          "rotation": [0, 0, 0],
+          "order": 1
+        },
+        "urdf": {
+          "visible": true,
+          "frameLocked": true,
+          "label": "LuxBot URDF",
+          "instanceId": "urdf",
+          "layerId": "foxglove.Urdf",
+          "sourceType": "topic",
+          "topic": "/robot_description",
+          "order": 2
+        }
+      },
+      "topics": {
+        "/sim/pv_array_markers": {
+          "visible": true
+        }
+      }
+    },
+    "Image!cam_front": {
+      "cameraState": {
+        "distance": 20,
+        "perspective": true,
+        "phi": 60,
+        "target": [0, 0, 0],
+        "targetOffset": [0, 0, 0],
+        "targetOrientation": [0, 0, 0, 1],
+        "thetaOffset": 45,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "imageMode": {
+        "imageTopic": "/cam_front/image_raw"
+      }
+    },
+    "Image!cam_rear": {
+      "imageMode": {
+        "imageTopic": "/cam_rear/image_raw"
+      }
+    },
+    "Plot!drop_ranges": {
+      "paths": [
+        {
+          "value": "/drop/fl/scan.ranges[0]",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "Front-Left Drop (m)"
+        },
+        {
+          "value": "/drop/fr/scan.ranges[0]",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "Front-Right Drop (m)"
+        },
+        {
+          "value": "/drop/rl/scan.ranges[0]",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "Rear-Left Drop (m)"
+        },
+        {
+          "value": "/drop/rr/scan.ranges[0]",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "Rear-Right Drop (m)"
+        }
+      ],
+      "minYValue": 0,
+      "maxYValue": 2.0,
+      "showLegend": true,
+      "isSynced": true,
+      "xAxisVal": "timestamp"
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": {
+    "first": "3D!lux_3d",
+    "second": {
+      "first": {
+        "first": "Image!cam_front",
+        "second": "Image!cam_rear",
+        "direction": "row"
+      },
+      "second": "Plot!drop_ranges",
+      "direction": "column",
+      "splitPercentage": 55
+    },
+    "direction": "row",
+    "splitPercentage": 58
+  }
+}
