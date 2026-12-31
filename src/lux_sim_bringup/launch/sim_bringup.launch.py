@@ -44,7 +44,7 @@ def generate_launch_description():
     ]
     if shutil.which('xvfb-run'):
         gz_cmd = [
-            'xvfb-run', '-a', '-s', '-screen 0 1280x720x24',
+            'xvfb-run', '-a', '-s', '-screen 0 1280x720x24 +extension GLX +render -noreset',
             'gz', 'sim', '-r', '-s', world_file,
         ]
     else:
