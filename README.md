@@ -9,9 +9,6 @@ LuxBot/
 ├── .gitignore
 ├── Makefile                         # 常用 colcon 编译/清理快捷命令
 ├── README.md
-├── docs/
-│   ├── PRD.md                       # 项目需求文档
-│   └── ARCHITECTURE.md              # 软件总体架构文档
 └── src/                             # ROS 2 单仓多包源码目录
     ├── lux_interfaces/              # [公共层] 自定义消息 / 服务 / 动作接口
     ├── lux_description/             # [公共层] 机器人 3D 模型 (URDF/Xacro) 与外参
