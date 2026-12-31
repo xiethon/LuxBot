@@ -1,7 +1,7 @@
 # LuxBot ROS 2 Colcon Build Wrapper
-# 默认将编译产物放在 Linux 原生目录 ~/lux_ws，避免在 Mac 共享盘上产生大量 IO 和构建垃圾。
+# 默认将编译产物 (build/install/log) 输出到当前项目根目录，可通过 WS_BASE=~/lux_ws 覆盖。
 
-WS_BASE ?= $(HOME)/lux_ws
+WS_BASE ?= $(CURDIR)
 SRC_DIR ?= $(CURDIR)/src
 
 .PHONY: build build-pkg clean test list
