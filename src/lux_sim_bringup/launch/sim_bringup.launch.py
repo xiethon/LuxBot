@@ -1,4 +1,5 @@
 import os
+import shutil
 import yaml
 
 from ament_index_python.packages import get_package_share_directory
@@ -32,9 +33,27 @@ def generate_launch_description():
 
     enable_foxglove = LaunchConfiguration('foxglove', default='true')
 
-    # 1. Headless Gazebo Harmonic with EGL software rendering (works cleanly on OrbStack/VM)
+    # 1. Headless Gazebo Harmonic with Mesa llvmpipe software rendering.
+    # Prefer xvfb-run (GLX + llvmpipe) to avoid OrbStack /dev/dri/card0 EGL rejection.
+    gz_env = [
+        SetEnvironmentVariable('GALLIUM_DRIVER', 'llvmpipe'),
+        SetEnvironmentVariable('LIBGL_ALWAYS_SOFTWARE', '1'),
+        SetEnvironmentVariable('LIBGL_DRI3_DISABLE', '1'),
+        SetEnvironmentVariable('MESA_GL_VERSION_OVERRIDE', '4.3'),
+        SetEnvironmentVariable('MESA_GLES_VERSION_OVERRIDE', '3.2'),
+    ]
+    if shutil.which('xvfb-run'):
+        gz_cmd = [
+            'xvfb-run', '-a', '-s', '-screen 0 1280x720x24',
+            'gz', 'sim', '-r', '-s', world_file,
+        ]
+    else:
+        gz_env.append(SetEnvironmentVariable('DISPLAY', ''))
+        gz_env.append(SetEnvironmentVariable('EGL_PLATFORM', 'surfaceless'))
+        gz_cmd = ['gz', 'sim', '-r', '-s', '--headless-rendering', world_file]
+
     gz_sim = ExecuteProcess(
-        cmd=['gz', 'sim', '-r', '-s', '--headless-rendering', world_file],
+        cmd=gz_cmd,
         output='screen',
     )
 
@@ -108,8 +127,7 @@ def generate_launch_description():
 
     return LaunchDescription([
         DeclareLaunchArgument('foxglove', default_value='true'),
-        SetEnvironmentVariable('DISPLAY', ''),
-        SetEnvironmentVariable('LIBGL_ALWAYS_SOFTWARE', '1'),
+        *gz_env,
         gz_sim,
         robot_desc_launch,
         map_to_odom_tf,
