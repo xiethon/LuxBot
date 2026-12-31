@@ -1,0 +1,34 @@
+# ROS 2 build artifacts
+build/
+install/
+log/
+compile_commands.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# C/C++
+*.o
+*.so
+*.a
+.cache/
+
+# macOS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Large data / bags / AI model weights
+*.mcap
+*.db3
+*.bag
+*.pt
+*.pth
+*.onnx
+*.engine
+*.rknn
+data/raw/

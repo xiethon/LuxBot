@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="solar_farm_stub">
+    <!-- Placeholder Gazebo Harmonic world stub -->
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+  </world>
+</sdf>
