@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish PV array geometry as ROS 2 MarkerArray for Foxglove 3D visualization.
 
-Reads the exact same pv_array_params.yaml used to generate Gazebo's solar_farm.sdf,
+Reads the exact same sim_world.yaml used to generate Gazebo's solar_farm.sdf,
 guaranteeing 0-offset alignment between Gazebo physics and Foxglove 3D display.
 """
 
@@ -16,14 +16,14 @@ from rclpy.qos import DurabilityPolicy, QoSProfile, ReliabilityPolicy
 from visualization_msgs.msg import Marker, MarkerArray
 
 
-class PvArrayMarkerNode(Node):
+class SimWorldVisualizerNode(Node):
     def __init__(self) -> None:
-        super().__init__('pv_array_marker_node')
+        super().__init__('sim_world_visualizer_node')
 
         default_cfg = str(
             Path(get_package_share_directory('lux_sim_bringup'))
             / 'config'
-            / 'pv_array_params.yaml'
+            / 'sim_world.yaml'
         )
         self.declare_parameter('config_file', default_cfg)
         cfg_path = Path(self.get_parameter('config_file').get_parameter_value().string_value)
@@ -36,7 +36,7 @@ class PvArrayMarkerNode(Node):
             reliability=ReliabilityPolicy.RELIABLE,
             durability=DurabilityPolicy.TRANSIENT_LOCAL,
         )
-        self.pub = self.create_publisher(MarkerArray, '/sim/pv_array_markers', qos)
+        self.pub = self.create_publisher(MarkerArray, '/sim/world_markers', qos)
         self.markers = self._build_markers()
 
         # Publish immediately and refresh at 1 Hz so late-connecting Foxglove clients always see it
@@ -186,7 +186,7 @@ class PvArrayMarkerNode(Node):
 
 def main(args=None) -> None:
     rclpy.init(args=args)
-    node = PvArrayMarkerNode()
+    node = SimWorldVisualizerNode()
     try:
         rclpy.spin(node)
     except KeyboardInterrupt:

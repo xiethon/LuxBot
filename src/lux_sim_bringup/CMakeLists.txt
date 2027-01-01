@@ -10,8 +10,8 @@ install(
 
 install(
   PROGRAMS
-    scripts/generate_solar_farm_sdf.py
-    scripts/pv_array_marker_node.py
+    scripts/generate_sim_world_sdf.py
+    scripts/sim_world_visualizer_node.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

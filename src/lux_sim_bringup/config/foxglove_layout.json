@@ -46,7 +46,7 @@
         }
       },
       "topics": {
-        "/sim/pv_array_markers": {
+        "/sim/world_markers": {
           "visible": true
         }
       }
