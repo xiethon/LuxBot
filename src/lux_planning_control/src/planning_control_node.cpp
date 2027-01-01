@@ -1,5 +1,7 @@
 #include <algorithm>
+#include <chrono>
 #include <cmath>
+#include <functional>
 #include <limits>
 #include <memory>
 #include <string>
@@ -182,7 +184,7 @@ private:
       return;
     }
     nav_msgs::msg::Path path;
-    path.header.stamp = this->get_clock().now();
+    path.header.stamp = this->get_clock()->now();
     path.header.frame_id = "map";
     path.poses.reserve(waypoints_.size());
     for (const auto & wp : waypoints_) {

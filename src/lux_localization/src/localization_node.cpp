@@ -1,4 +1,6 @@
+#include <chrono>
 #include <cmath>
+#include <functional>
 #include <memory>
 #include <string>
 
@@ -12,6 +14,7 @@
 #include "sensor_msgs/msg/nav_sat_fix.hpp"
 #include "tf2/LinearMath/Matrix3x3.h"
 #include "tf2/LinearMath/Quaternion.h"
+#include "tf2/LinearMath/Vector3.h"
 #include "tf2_ros/transform_broadcaster.h"
 
 namespace
@@ -200,7 +203,7 @@ private:
 
   void publishEstimate()
   {
-    const auto now = this->get_clock().now();
+    const auto now = this->get_clock()->now();
 
     // 1. Broadcast dynamic TF: map -> odom
     geometry_msgs::msg::TransformStamped tf_msg;
