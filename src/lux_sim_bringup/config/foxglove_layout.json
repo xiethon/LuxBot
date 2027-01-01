@@ -3,10 +3,10 @@
     "3D!lux_3d": {
       "cameraState": {
         "perspective": true,
-        "distance": 36.0,
+        "distance": 20.0,
         "phi": 55.0,
         "thetaOffset": 45.0,
-        "targetOffset": [16.0, 0.0, 1.2],
+        "targetOffset": [4.5, 0.0, 1.2],
         "target": [0.0, 0.0, 0.0],
         "targetOrientation": [0.0, 0.0, 0.0, 1.0],
         "fovy": 45.0,
@@ -28,9 +28,9 @@
           "label": "Grid",
           "instanceId": "grid",
           "layerId": "foxglove.Grid",
-          "size": 60,
-          "divisions": 60,
-          "position": [20, 0, 0],
+          "size": 30,
+          "divisions": 30,
+          "position": [5, 0, 0],
           "rotation": [0, 0, 0],
           "order": 1
         },
