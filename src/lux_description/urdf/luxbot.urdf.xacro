@@ -242,12 +242,13 @@
       </visual>
     </link>
 
-    <!-- Local +X points straight downward (pitch = +pi/2), rotated 45 deg around ray axis so the
-         5-ray ToF cone (~4.2 cm projection on X & Y) spans 4 cm panel gaps without delaying cliff detection -->
+    <!-- Local +X points straight downward (pitch = +pi/2).
+         5x5 2D multi-zone ToF cone (±0.26 rad -> 9.5 cm x 9.5 cm footprint at z=0.18 m,
+         mirroring industrial ST VL53L5CX sensors): immune to 4 cm panel gaps at ANY yaw angle 0~360 deg. -->
     <joint name="drop_${name}_joint" type="fixed">
       <parent link="base_footprint"/>
       <child link="drop_${name}_link"/>
-      <origin xyz="${x_pos} ${y_pos} 0.18" rpy="${pi/4} ${pi/2} 0"/>
+      <origin xyz="${x_pos} ${y_pos} 0.18" rpy="0 ${pi/2} 0"/>
     </joint>
 
     <gazebo reference="drop_${name}_link">
@@ -261,9 +262,15 @@
             <horizontal>
               <samples>5</samples>
               <resolution>1</resolution>
-              <min_angle>-0.165</min_angle>
-              <max_angle>0.165</max_angle>
+              <min_angle>-0.26</min_angle>
+              <max_angle>0.26</max_angle>
             </horizontal>
+            <vertical>
+              <samples>5</samples>
+              <resolution>1</resolution>
+              <min_angle>-0.26</min_angle>
+              <max_angle>0.26</max_angle>
+            </vertical>
           </scan>
           <range>
             <min>0.05</min>

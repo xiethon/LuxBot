@@ -15,6 +15,7 @@ Safety interlock rules:
 """
 
 import math
+import struct
 from typing import Dict
 
 from geometry_msgs.msg import Twist
@@ -22,7 +23,7 @@ from lux_interfaces.msg import SafetyStatus
 import rclpy
 from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
-from sensor_msgs.msg import Imu, LaserScan
+from sensor_msgs.msg import Imu, PointCloud2
 
 
 class SimSafetyMcuNode(Node):
@@ -65,9 +66,9 @@ class SimSafetyMcuNode(Node):
         self.create_subscription(Imu, '/imu/data', self._imu_cb, qos_profile_sensor_data)
         for corner in ('fl', 'fr', 'rl', 'rr'):
             self.create_subscription(
-                LaserScan,
-                f'/drop/{corner}/scan',
-                lambda msg, c=corner: self._drop_cb(msg, c),
+                PointCloud2,
+                f'/drop/{corner}/points',
+                lambda msg, c=corner: self._drop_pc_cb(msg, c),
                 qos_profile_sensor_data,
             )
 
@@ -89,14 +90,33 @@ class SimSafetyMcuNode(Node):
         self.latest_cmd = msg
         self.last_cmd_time_ns = self.get_clock().now().nanoseconds
 
-    def _drop_cb(self, msg: LaserScan, corner: str) -> None:
-        # Use minimum ray across the narrow ToF cone so 4 cm inter-panel gaps never false-trigger
-        valid = [r for r in msg.ranges if math.isfinite(r) and r >= msg.range_min]
-        if valid:
-            self.drop_ranges[corner] = min(valid)
-        else:
-            # All rays returned inf -> deep void / cliff overhang
-            self.drop_ranges[corner] = msg.range_max
+    def _drop_pc_cb(self, msg: PointCloud2, corner: str) -> None:
+        # 5x5 2D multi-zone ToF: take minimum finite range across all 25 rays so 4 cm panel gaps
+        # can NEVER false-trigger regardless of robot yaw angle (0~360 deg).
+        offsets = {f.name: f.offset for f in msg.fields}
+        if 'x' not in offsets or 'y' not in offsets or 'z' not in offsets:
+            return
+        ox, oy, oz = offsets['x'], offsets['y'], offsets['z']
+        step = msg.point_step
+        data = msg.data
+        n_pts = msg.width * msg.height
+        fmt = '>f' if msg.is_bigendian else '<f'
+
+        min_r = 3.0
+        found = False
+        for i in range(n_pts):
+            base = i * step
+            x = struct.unpack_from(fmt, data, base + ox)[0]
+            y = struct.unpack_from(fmt, data, base + oy)[0]
+            z = struct.unpack_from(fmt, data, base + oz)[0]
+            if math.isfinite(x) and math.isfinite(y) and math.isfinite(z):
+                r = math.sqrt(x * x + y * y + z * z)
+                if r >= 0.05:
+                    if r < min_r:
+                        min_r = r
+                    found = True
+
+        self.drop_ranges[corner] = min_r if found else 3.0
         self.drop_received[corner] = True
 
     def _imu_cb(self, msg: Imu) -> None:
@@ -151,6 +171,10 @@ class SimSafetyMcuNode(Node):
             st.watchdog_timeout = dt_s > self.watchdog_timeout_s
 
         vals = list(self.drop_ranges.values())
+        st.drop_fl_m = float(self.drop_ranges['fl'])
+        st.drop_fr_m = float(self.drop_ranges['fr'])
+        st.drop_rl_m = float(self.drop_ranges['rl'])
+        st.drop_rr_m = float(self.drop_ranges['rr'])
         st.min_drop_range_m = float(min(vals))
         st.max_drop_range_m = float(max(vals))
         st.pitch_deg = float(self.pitch_deg)

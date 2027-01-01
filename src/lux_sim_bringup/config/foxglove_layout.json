@@ -94,25 +94,25 @@
     "Plot!drop_ranges": {
       "paths": [
         {
-          "value": "/drop/fl/scan.ranges[2]",
+          "value": "/safety/status.drop_fl_m",
           "enabled": true,
           "timestampMethod": "receiveTime",
           "label": "Front-Left Drop (m)"
         },
         {
-          "value": "/drop/fr/scan.ranges[2]",
+          "value": "/safety/status.drop_fr_m",
           "enabled": true,
           "timestampMethod": "receiveTime",
           "label": "Front-Right Drop (m)"
         },
         {
-          "value": "/drop/rl/scan.ranges[2]",
+          "value": "/safety/status.drop_rl_m",
           "enabled": true,
           "timestampMethod": "receiveTime",
           "label": "Rear-Left Drop (m)"
         },
         {
-          "value": "/drop/rr/scan.ranges[2]",
+          "value": "/safety/status.drop_rr_m",
           "enabled": true,
           "timestampMethod": "receiveTime",
           "label": "Rear-Right Drop (m)"
