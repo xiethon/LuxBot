@@ -19,12 +19,4 @@ pv_array:
   gap_m: 0.04              # 4 cm inter-panel gap
   start_x_m: -1.10         # panel col 0 left edge (robot spawns cleanly at x=0, y=0)
 
-obstacles:
-  - name: debris_01
-    x: 4.50
-    y: 0.80
-    size: [0.22, 0.18, 0.10]
-  - name: debris_02
-    x: 8.20
-    y: -0.90
-    size: [0.25, 0.20, 0.12]
+obstacles: []
