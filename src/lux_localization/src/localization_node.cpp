@@ -19,7 +19,8 @@
 
 namespace
 {
-constexpr double kEarthRadiusM = 6378137.0;
+constexpr double kWgs84A = 6378137.0;
+constexpr double kWgs84E2 = 0.00669437999014;
 constexpr double kDegToRad = M_PI / 180.0;
 
 double wrapAngle(double a)
@@ -153,10 +154,22 @@ private:
       return;
     }
 
-    // WGS84 -> local ENU (East = +X, North = +Y)
+    // WGS84 -> local ENU (East = +X, North = +Y) using exact ellipsoid radii
     const double lat_ref = origin_lat_ * kDegToRad;
-    const double ant_e = (msg->longitude - origin_lon_) * kDegToRad * kEarthRadiusM * std::cos(lat_ref);
-    const double ant_n = (msg->latitude - origin_lat_) * kDegToRad * kEarthRadiusM;
+    const double sin_lat = std::sin(lat_ref);
+    const double denom = std::sqrt(1.0 - kWgs84E2 * sin_lat * sin_lat);
+    const double rn = kWgs84A / denom;
+    const double rm = kWgs84A * (1.0 - kWgs84E2) / (denom * denom * denom);
+    const double ant_e = (msg->longitude - origin_lon_) * kDegToRad * rn * std::cos(lat_ref);
+    const double ant_n = (msg->latitude - origin_lat_) * kDegToRad * rm;
+
+    // Sanity innovation gate: reject absurd GNSS outliers (>500m from station origin)
+    if (std::hypot(ant_e, ant_n) > 500.0) {
+      RCLCPP_WARN_THROTTLE(
+        this->get_logger(), *this->get_clock(), 3000,
+        "Rejected extreme GNSS outlier: ENU=(%.1f, %.1f) m", ant_e, ant_n);
+      return;
+    }
 
     // Current fused yaw estimate (use dual-antenna RTK yaw when valid)
     const double cur_yaw = wrapAngle(mo_yaw_ + odom_yaw_);
@@ -250,8 +263,8 @@ private:
     odom_out.twist.twist.angular.z = odom_wz_;
     global_odom_pub_->publish(odom_out);
 
-    // 3. Append to driven trail path every 0.15 m for Foxglove visualization
-    if (std::hypot(gx - last_trail_x_, gy - last_trail_y_) >= 0.15) {
+    // 3. Append to driven trail path every 0.15 m once RTK has locked
+    if (initialized_ && std::hypot(gx - last_trail_x_, gy - last_trail_y_) >= 0.15) {
       geometry_msgs::msg::PoseStamped ps;
       ps.header.stamp = now;
       ps.header.frame_id = "map";

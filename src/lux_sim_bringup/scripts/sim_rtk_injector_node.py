@@ -20,7 +20,16 @@ from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
 from sensor_msgs.msg import NavSatFix, NavSatStatus
 
-EARTH_RADIUS_M = 6378137.0
+WGS84_A = 6378137.0
+WGS84_E2 = 0.00669437999014
+
+
+def wgs84_radii(lat_rad: float):
+    sin_lat = math.sin(lat_rad)
+    denom = math.sqrt(1.0 - WGS84_E2 * sin_lat * sin_lat)
+    rn = WGS84_A / denom
+    rm = WGS84_A * (1.0 - WGS84_E2) / (denom ** 3)
+    return rm, rn
 
 MODE_SPECS = {
     'FIXED':  (GnssHeading.MODE_FIXED,  NavSatStatus.STATUS_GBAS_FIX, 0.015, 0.025, 0.015),
@@ -102,18 +111,25 @@ class SimRtkInjectorNode(Node):
             return out
 
         lat_rad = math.radians(raw.latitude)
+        rm, rn = wgs84_radii(lat_rad)
         de, dn, du = 0.0, 0.0, 0.0
-        if apply_extra_noise and self.mode_name in ('FLOAT', 'SINGLE'):
-            # Correlated random walk + white noise
-            step = 0.04 if self.mode_name == 'FLOAT' else 0.25
-            self.drift_e_m = max(-sigma_xy * 2.0, min(sigma_xy * 2.0, self.drift_e_m + random.gauss(0.0, step)))
-            self.drift_n_m = max(-sigma_xy * 2.0, min(sigma_xy * 2.0, self.drift_n_m + random.gauss(0.0, step)))
-            de = self.drift_e_m + random.gauss(0.0, sigma_xy * 0.35)
-            dn = self.drift_n_m + random.gauss(0.0, sigma_xy * 0.35)
-            du = random.gauss(0.0, sigma_z * 0.5)
+        if apply_extra_noise:
+            if self.mode_name == 'FIXED':
+                # Realistic RTK-FIXED centimeter-level white noise
+                de = random.gauss(0.0, sigma_xy)
+                dn = random.gauss(0.0, sigma_xy)
+                du = random.gauss(0.0, sigma_z)
+            elif self.mode_name in ('FLOAT', 'SINGLE'):
+                # Correlated random walk + white noise
+                step = 0.04 if self.mode_name == 'FLOAT' else 0.25
+                self.drift_e_m = max(-sigma_xy * 2.0, min(sigma_xy * 2.0, self.drift_e_m + random.gauss(0.0, step)))
+                self.drift_n_m = max(-sigma_xy * 2.0, min(sigma_xy * 2.0, self.drift_n_m + random.gauss(0.0, step)))
+                de = self.drift_e_m + random.gauss(0.0, sigma_xy * 0.35)
+                dn = self.drift_n_m + random.gauss(0.0, sigma_xy * 0.35)
+                du = random.gauss(0.0, sigma_z * 0.5)
 
-        out.latitude = raw.latitude + math.degrees(dn / EARTH_RADIUS_M)
-        out.longitude = raw.longitude + math.degrees(de / (EARTH_RADIUS_M * max(0.1, math.cos(lat_rad))))
+        out.latitude = raw.latitude + math.degrees(dn / rm)
+        out.longitude = raw.longitude + math.degrees(de / (rn * max(0.1, math.cos(lat_rad))))
         out.altitude = raw.altitude + du
 
         var_xy = sigma_xy * sigma_xy
@@ -152,12 +168,13 @@ class SimRtkInjectorNode(Node):
             self.heading_pub.publish(h)
             return
 
-        # Compute local ENU vector from aux (rear) -> main (front)
+        # Compute local ENU vector from aux (rear) -> main (front) using WGS84 radii
         lat_ref = math.radians(self.last_aux_raw.latitude)
-        d_north = math.radians(self.last_main_raw.latitude - self.last_aux_raw.latitude) * EARTH_RADIUS_M
+        rm, rn = wgs84_radii(lat_ref)
+        d_north = math.radians(self.last_main_raw.latitude - self.last_aux_raw.latitude) * rm
         d_east = (
             math.radians(self.last_main_raw.longitude - self.last_aux_raw.longitude)
-            * EARTH_RADIUS_M
+            * rn
             * math.cos(lat_ref)
         )
         baseline = math.hypot(d_east, d_north)

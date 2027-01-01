@@ -176,16 +176,8 @@
         <update_rate>10</update_rate>
         <topic>${topic_name}</topic>
         <gz_frame_id>${name}_link</gz_frame_id>
-        <navsat>
-          <position_sensing>
-            <horizontal>
-              <noise type="gaussian"><mean>0.0</mean><stddev>0.015</stddev></noise>
-            </horizontal>
-            <vertical>
-              <noise type="gaussian"><mean>0.0</mean><stddev>0.025</stddev></noise>
-            </vertical>
-          </position_sensing>
-        </navsat>
+        <!-- Keep Gazebo raw NavSat noiseless (gz-sensors applies horizontal noise in rad/deg, not meters!).
+             Realistic metric RTK noise (FIXED/FLOAT/SINGLE/LOST) is injected by sim_rtk_injector_node.py. -->
       </sensor>
     </gazebo>
   </xacro:macro>
