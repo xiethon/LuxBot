@@ -75,9 +75,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c0_frame_vis">
-        <pose>-21.2800 -2.8500 0 0 0 0</pose>
+        <pose>-21.2800 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -86,9 +86,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c0_glass_vis">
-        <pose>-21.2800 -2.8500 0.0015 0 0 0</pose>
+        <pose>-21.2800 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -108,9 +108,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c1_frame_vis">
-        <pose>-19.0400 -2.8500 0 0 0 0</pose>
+        <pose>-19.0400 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -119,9 +119,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c1_glass_vis">
-        <pose>-19.0400 -2.8500 0.0015 0 0 0</pose>
+        <pose>-19.0400 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -141,9 +141,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c2_frame_vis">
-        <pose>-16.8000 -2.8500 0 0 0 0</pose>
+        <pose>-16.8000 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -152,9 +152,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c2_glass_vis">
-        <pose>-16.8000 -2.8500 0.0015 0 0 0</pose>
+        <pose>-16.8000 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -174,9 +174,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c3_frame_vis">
-        <pose>-14.5600 -2.8500 0 0 0 0</pose>
+        <pose>-14.5600 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -185,9 +185,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c3_glass_vis">
-        <pose>-14.5600 -2.8500 0.0015 0 0 0</pose>
+        <pose>-14.5600 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -207,9 +207,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c4_frame_vis">
-        <pose>-12.3200 -2.8500 0 0 0 0</pose>
+        <pose>-12.3200 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -218,9 +218,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c4_glass_vis">
-        <pose>-12.3200 -2.8500 0.0015 0 0 0</pose>
+        <pose>-12.3200 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -240,9 +240,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c5_frame_vis">
-        <pose>-10.0800 -2.8500 0 0 0 0</pose>
+        <pose>-10.0800 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -251,9 +251,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c5_glass_vis">
-        <pose>-10.0800 -2.8500 0.0015 0 0 0</pose>
+        <pose>-10.0800 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -273,9 +273,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c6_frame_vis">
-        <pose>-7.8400 -2.8500 0 0 0 0</pose>
+        <pose>-7.8400 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -284,9 +284,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c6_glass_vis">
-        <pose>-7.8400 -2.8500 0.0015 0 0 0</pose>
+        <pose>-7.8400 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -306,9 +306,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c7_frame_vis">
-        <pose>-5.6000 -2.8500 0 0 0 0</pose>
+        <pose>-5.6000 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -317,9 +317,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c7_glass_vis">
-        <pose>-5.6000 -2.8500 0.0015 0 0 0</pose>
+        <pose>-5.6000 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -339,9 +339,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c8_frame_vis">
-        <pose>-3.3600 -2.8500 0 0 0 0</pose>
+        <pose>-3.3600 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -350,9 +350,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c8_glass_vis">
-        <pose>-3.3600 -2.8500 0.0015 0 0 0</pose>
+        <pose>-3.3600 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -372,9 +372,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c9_frame_vis">
-        <pose>-1.1200 -2.8500 0 0 0 0</pose>
+        <pose>-1.1200 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -383,9 +383,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c9_glass_vis">
-        <pose>-1.1200 -2.8500 0.0015 0 0 0</pose>
+        <pose>-1.1200 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -405,9 +405,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c10_frame_vis">
-        <pose>1.1200 -2.8500 0 0 0 0</pose>
+        <pose>1.1200 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -416,9 +416,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c10_glass_vis">
-        <pose>1.1200 -2.8500 0.0015 0 0 0</pose>
+        <pose>1.1200 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -438,9 +438,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c11_frame_vis">
-        <pose>3.3600 -2.8500 0 0 0 0</pose>
+        <pose>3.3600 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -449,9 +449,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c11_glass_vis">
-        <pose>3.3600 -2.8500 0.0015 0 0 0</pose>
+        <pose>3.3600 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -471,9 +471,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c12_frame_vis">
-        <pose>5.6000 -2.8500 0 0 0 0</pose>
+        <pose>5.6000 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -482,9 +482,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c12_glass_vis">
-        <pose>5.6000 -2.8500 0.0015 0 0 0</pose>
+        <pose>5.6000 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -504,9 +504,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c13_frame_vis">
-        <pose>7.8400 -2.8500 0 0 0 0</pose>
+        <pose>7.8400 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -515,9 +515,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c13_glass_vis">
-        <pose>7.8400 -2.8500 0.0015 0 0 0</pose>
+        <pose>7.8400 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -537,9 +537,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c14_frame_vis">
-        <pose>10.0800 -2.8500 0 0 0 0</pose>
+        <pose>10.0800 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -548,9 +548,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c14_glass_vis">
-        <pose>10.0800 -2.8500 0.0015 0 0 0</pose>
+        <pose>10.0800 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -570,9 +570,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c15_frame_vis">
-        <pose>12.3200 -2.8500 0 0 0 0</pose>
+        <pose>12.3200 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -581,9 +581,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c15_glass_vis">
-        <pose>12.3200 -2.8500 0.0015 0 0 0</pose>
+        <pose>12.3200 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -603,9 +603,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c16_frame_vis">
-        <pose>14.5600 -2.8500 0 0 0 0</pose>
+        <pose>14.5600 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -614,9 +614,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c16_glass_vis">
-        <pose>14.5600 -2.8500 0.0015 0 0 0</pose>
+        <pose>14.5600 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -636,9 +636,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c17_frame_vis">
-        <pose>16.8000 -2.8500 0 0 0 0</pose>
+        <pose>16.8000 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -647,9 +647,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c17_glass_vis">
-        <pose>16.8000 -2.8500 0.0015 0 0 0</pose>
+        <pose>16.8000 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -669,9 +669,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c18_frame_vis">
-        <pose>19.0400 -2.8500 0 0 0 0</pose>
+        <pose>19.0400 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -680,9 +680,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c18_glass_vis">
-        <pose>19.0400 -2.8500 0.0015 0 0 0</pose>
+        <pose>19.0400 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -702,9 +702,9 @@
         </surface>
       </collision>
       <visual name="panel_r0_c19_frame_vis">
-        <pose>21.2800 -2.8500 0 0 0 0</pose>
+        <pose>21.2800 -2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -713,9 +713,9 @@
         </material>
       </visual>
       <visual name="panel_r0_c19_glass_vis">
-        <pose>21.2800 -2.8500 0.0015 0 0 0</pose>
+        <pose>21.2800 -2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -735,9 +735,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c0_frame_vis">
-        <pose>-21.2800 -1.7100 0 0 0 0</pose>
+        <pose>-21.2800 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -746,9 +746,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c0_glass_vis">
-        <pose>-21.2800 -1.7100 0.0015 0 0 0</pose>
+        <pose>-21.2800 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -768,9 +768,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c1_frame_vis">
-        <pose>-19.0400 -1.7100 0 0 0 0</pose>
+        <pose>-19.0400 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -779,9 +779,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c1_glass_vis">
-        <pose>-19.0400 -1.7100 0.0015 0 0 0</pose>
+        <pose>-19.0400 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -801,9 +801,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c2_frame_vis">
-        <pose>-16.8000 -1.7100 0 0 0 0</pose>
+        <pose>-16.8000 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -812,9 +812,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c2_glass_vis">
-        <pose>-16.8000 -1.7100 0.0015 0 0 0</pose>
+        <pose>-16.8000 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -834,9 +834,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c3_frame_vis">
-        <pose>-14.5600 -1.7100 0 0 0 0</pose>
+        <pose>-14.5600 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -845,9 +845,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c3_glass_vis">
-        <pose>-14.5600 -1.7100 0.0015 0 0 0</pose>
+        <pose>-14.5600 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -867,9 +867,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c4_frame_vis">
-        <pose>-12.3200 -1.7100 0 0 0 0</pose>
+        <pose>-12.3200 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -878,9 +878,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c4_glass_vis">
-        <pose>-12.3200 -1.7100 0.0015 0 0 0</pose>
+        <pose>-12.3200 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -900,9 +900,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c5_frame_vis">
-        <pose>-10.0800 -1.7100 0 0 0 0</pose>
+        <pose>-10.0800 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -911,9 +911,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c5_glass_vis">
-        <pose>-10.0800 -1.7100 0.0015 0 0 0</pose>
+        <pose>-10.0800 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -933,9 +933,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c6_frame_vis">
-        <pose>-7.8400 -1.7100 0 0 0 0</pose>
+        <pose>-7.8400 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -944,9 +944,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c6_glass_vis">
-        <pose>-7.8400 -1.7100 0.0015 0 0 0</pose>
+        <pose>-7.8400 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -966,9 +966,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c7_frame_vis">
-        <pose>-5.6000 -1.7100 0 0 0 0</pose>
+        <pose>-5.6000 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -977,9 +977,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c7_glass_vis">
-        <pose>-5.6000 -1.7100 0.0015 0 0 0</pose>
+        <pose>-5.6000 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -999,9 +999,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c8_frame_vis">
-        <pose>-3.3600 -1.7100 0 0 0 0</pose>
+        <pose>-3.3600 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1010,9 +1010,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c8_glass_vis">
-        <pose>-3.3600 -1.7100 0.0015 0 0 0</pose>
+        <pose>-3.3600 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1032,9 +1032,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c9_frame_vis">
-        <pose>-1.1200 -1.7100 0 0 0 0</pose>
+        <pose>-1.1200 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1043,9 +1043,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c9_glass_vis">
-        <pose>-1.1200 -1.7100 0.0015 0 0 0</pose>
+        <pose>-1.1200 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1065,9 +1065,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c10_frame_vis">
-        <pose>1.1200 -1.7100 0 0 0 0</pose>
+        <pose>1.1200 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1076,9 +1076,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c10_glass_vis">
-        <pose>1.1200 -1.7100 0.0015 0 0 0</pose>
+        <pose>1.1200 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1098,9 +1098,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c11_frame_vis">
-        <pose>3.3600 -1.7100 0 0 0 0</pose>
+        <pose>3.3600 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1109,9 +1109,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c11_glass_vis">
-        <pose>3.3600 -1.7100 0.0015 0 0 0</pose>
+        <pose>3.3600 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1131,9 +1131,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c12_frame_vis">
-        <pose>5.6000 -1.7100 0 0 0 0</pose>
+        <pose>5.6000 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1142,9 +1142,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c12_glass_vis">
-        <pose>5.6000 -1.7100 0.0015 0 0 0</pose>
+        <pose>5.6000 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1164,9 +1164,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c13_frame_vis">
-        <pose>7.8400 -1.7100 0 0 0 0</pose>
+        <pose>7.8400 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1175,9 +1175,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c13_glass_vis">
-        <pose>7.8400 -1.7100 0.0015 0 0 0</pose>
+        <pose>7.8400 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1197,9 +1197,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c14_frame_vis">
-        <pose>10.0800 -1.7100 0 0 0 0</pose>
+        <pose>10.0800 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1208,9 +1208,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c14_glass_vis">
-        <pose>10.0800 -1.7100 0.0015 0 0 0</pose>
+        <pose>10.0800 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1230,9 +1230,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c15_frame_vis">
-        <pose>12.3200 -1.7100 0 0 0 0</pose>
+        <pose>12.3200 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1241,9 +1241,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c15_glass_vis">
-        <pose>12.3200 -1.7100 0.0015 0 0 0</pose>
+        <pose>12.3200 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1263,9 +1263,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c16_frame_vis">
-        <pose>14.5600 -1.7100 0 0 0 0</pose>
+        <pose>14.5600 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1274,9 +1274,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c16_glass_vis">
-        <pose>14.5600 -1.7100 0.0015 0 0 0</pose>
+        <pose>14.5600 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1296,9 +1296,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c17_frame_vis">
-        <pose>16.8000 -1.7100 0 0 0 0</pose>
+        <pose>16.8000 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1307,9 +1307,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c17_glass_vis">
-        <pose>16.8000 -1.7100 0.0015 0 0 0</pose>
+        <pose>16.8000 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1329,9 +1329,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c18_frame_vis">
-        <pose>19.0400 -1.7100 0 0 0 0</pose>
+        <pose>19.0400 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1340,9 +1340,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c18_glass_vis">
-        <pose>19.0400 -1.7100 0.0015 0 0 0</pose>
+        <pose>19.0400 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1362,9 +1362,9 @@
         </surface>
       </collision>
       <visual name="panel_r1_c19_frame_vis">
-        <pose>21.2800 -1.7100 0 0 0 0</pose>
+        <pose>21.2800 -1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1373,9 +1373,9 @@
         </material>
       </visual>
       <visual name="panel_r1_c19_glass_vis">
-        <pose>21.2800 -1.7100 0.0015 0 0 0</pose>
+        <pose>21.2800 -1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1395,9 +1395,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c0_frame_vis">
-        <pose>-21.2800 -0.5700 0 0 0 0</pose>
+        <pose>-21.2800 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1406,9 +1406,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c0_glass_vis">
-        <pose>-21.2800 -0.5700 0.0015 0 0 0</pose>
+        <pose>-21.2800 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1428,9 +1428,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c1_frame_vis">
-        <pose>-19.0400 -0.5700 0 0 0 0</pose>
+        <pose>-19.0400 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1439,9 +1439,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c1_glass_vis">
-        <pose>-19.0400 -0.5700 0.0015 0 0 0</pose>
+        <pose>-19.0400 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1461,9 +1461,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c2_frame_vis">
-        <pose>-16.8000 -0.5700 0 0 0 0</pose>
+        <pose>-16.8000 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1472,9 +1472,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c2_glass_vis">
-        <pose>-16.8000 -0.5700 0.0015 0 0 0</pose>
+        <pose>-16.8000 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1494,9 +1494,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c3_frame_vis">
-        <pose>-14.5600 -0.5700 0 0 0 0</pose>
+        <pose>-14.5600 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1505,9 +1505,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c3_glass_vis">
-        <pose>-14.5600 -0.5700 0.0015 0 0 0</pose>
+        <pose>-14.5600 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1527,9 +1527,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c4_frame_vis">
-        <pose>-12.3200 -0.5700 0 0 0 0</pose>
+        <pose>-12.3200 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1538,9 +1538,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c4_glass_vis">
-        <pose>-12.3200 -0.5700 0.0015 0 0 0</pose>
+        <pose>-12.3200 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1560,9 +1560,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c5_frame_vis">
-        <pose>-10.0800 -0.5700 0 0 0 0</pose>
+        <pose>-10.0800 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1571,9 +1571,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c5_glass_vis">
-        <pose>-10.0800 -0.5700 0.0015 0 0 0</pose>
+        <pose>-10.0800 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1593,9 +1593,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c6_frame_vis">
-        <pose>-7.8400 -0.5700 0 0 0 0</pose>
+        <pose>-7.8400 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1604,9 +1604,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c6_glass_vis">
-        <pose>-7.8400 -0.5700 0.0015 0 0 0</pose>
+        <pose>-7.8400 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1626,9 +1626,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c7_frame_vis">
-        <pose>-5.6000 -0.5700 0 0 0 0</pose>
+        <pose>-5.6000 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1637,9 +1637,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c7_glass_vis">
-        <pose>-5.6000 -0.5700 0.0015 0 0 0</pose>
+        <pose>-5.6000 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1659,9 +1659,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c8_frame_vis">
-        <pose>-3.3600 -0.5700 0 0 0 0</pose>
+        <pose>-3.3600 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1670,9 +1670,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c8_glass_vis">
-        <pose>-3.3600 -0.5700 0.0015 0 0 0</pose>
+        <pose>-3.3600 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1692,9 +1692,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c9_frame_vis">
-        <pose>-1.1200 -0.5700 0 0 0 0</pose>
+        <pose>-1.1200 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1703,9 +1703,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c9_glass_vis">
-        <pose>-1.1200 -0.5700 0.0015 0 0 0</pose>
+        <pose>-1.1200 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1725,9 +1725,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c10_frame_vis">
-        <pose>1.1200 -0.5700 0 0 0 0</pose>
+        <pose>1.1200 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1736,9 +1736,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c10_glass_vis">
-        <pose>1.1200 -0.5700 0.0015 0 0 0</pose>
+        <pose>1.1200 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1758,9 +1758,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c11_frame_vis">
-        <pose>3.3600 -0.5700 0 0 0 0</pose>
+        <pose>3.3600 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1769,9 +1769,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c11_glass_vis">
-        <pose>3.3600 -0.5700 0.0015 0 0 0</pose>
+        <pose>3.3600 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1791,9 +1791,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c12_frame_vis">
-        <pose>5.6000 -0.5700 0 0 0 0</pose>
+        <pose>5.6000 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1802,9 +1802,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c12_glass_vis">
-        <pose>5.6000 -0.5700 0.0015 0 0 0</pose>
+        <pose>5.6000 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1824,9 +1824,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c13_frame_vis">
-        <pose>7.8400 -0.5700 0 0 0 0</pose>
+        <pose>7.8400 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1835,9 +1835,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c13_glass_vis">
-        <pose>7.8400 -0.5700 0.0015 0 0 0</pose>
+        <pose>7.8400 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1857,9 +1857,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c14_frame_vis">
-        <pose>10.0800 -0.5700 0 0 0 0</pose>
+        <pose>10.0800 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1868,9 +1868,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c14_glass_vis">
-        <pose>10.0800 -0.5700 0.0015 0 0 0</pose>
+        <pose>10.0800 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1890,9 +1890,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c15_frame_vis">
-        <pose>12.3200 -0.5700 0 0 0 0</pose>
+        <pose>12.3200 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1901,9 +1901,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c15_glass_vis">
-        <pose>12.3200 -0.5700 0.0015 0 0 0</pose>
+        <pose>12.3200 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1923,9 +1923,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c16_frame_vis">
-        <pose>14.5600 -0.5700 0 0 0 0</pose>
+        <pose>14.5600 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1934,9 +1934,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c16_glass_vis">
-        <pose>14.5600 -0.5700 0.0015 0 0 0</pose>
+        <pose>14.5600 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1956,9 +1956,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c17_frame_vis">
-        <pose>16.8000 -0.5700 0 0 0 0</pose>
+        <pose>16.8000 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -1967,9 +1967,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c17_glass_vis">
-        <pose>16.8000 -0.5700 0.0015 0 0 0</pose>
+        <pose>16.8000 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -1989,9 +1989,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c18_frame_vis">
-        <pose>19.0400 -0.5700 0 0 0 0</pose>
+        <pose>19.0400 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2000,9 +2000,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c18_glass_vis">
-        <pose>19.0400 -0.5700 0.0015 0 0 0</pose>
+        <pose>19.0400 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2022,9 +2022,9 @@
         </surface>
       </collision>
       <visual name="panel_r2_c19_frame_vis">
-        <pose>21.2800 -0.5700 0 0 0 0</pose>
+        <pose>21.2800 -0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2033,9 +2033,9 @@
         </material>
       </visual>
       <visual name="panel_r2_c19_glass_vis">
-        <pose>21.2800 -0.5700 0.0015 0 0 0</pose>
+        <pose>21.2800 -0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2055,9 +2055,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c0_frame_vis">
-        <pose>-21.2800 0.5700 0 0 0 0</pose>
+        <pose>-21.2800 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2066,9 +2066,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c0_glass_vis">
-        <pose>-21.2800 0.5700 0.0015 0 0 0</pose>
+        <pose>-21.2800 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2088,9 +2088,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c1_frame_vis">
-        <pose>-19.0400 0.5700 0 0 0 0</pose>
+        <pose>-19.0400 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2099,9 +2099,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c1_glass_vis">
-        <pose>-19.0400 0.5700 0.0015 0 0 0</pose>
+        <pose>-19.0400 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2121,9 +2121,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c2_frame_vis">
-        <pose>-16.8000 0.5700 0 0 0 0</pose>
+        <pose>-16.8000 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2132,9 +2132,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c2_glass_vis">
-        <pose>-16.8000 0.5700 0.0015 0 0 0</pose>
+        <pose>-16.8000 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2154,9 +2154,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c3_frame_vis">
-        <pose>-14.5600 0.5700 0 0 0 0</pose>
+        <pose>-14.5600 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2165,9 +2165,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c3_glass_vis">
-        <pose>-14.5600 0.5700 0.0015 0 0 0</pose>
+        <pose>-14.5600 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2187,9 +2187,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c4_frame_vis">
-        <pose>-12.3200 0.5700 0 0 0 0</pose>
+        <pose>-12.3200 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2198,9 +2198,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c4_glass_vis">
-        <pose>-12.3200 0.5700 0.0015 0 0 0</pose>
+        <pose>-12.3200 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2220,9 +2220,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c5_frame_vis">
-        <pose>-10.0800 0.5700 0 0 0 0</pose>
+        <pose>-10.0800 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2231,9 +2231,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c5_glass_vis">
-        <pose>-10.0800 0.5700 0.0015 0 0 0</pose>
+        <pose>-10.0800 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2253,9 +2253,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c6_frame_vis">
-        <pose>-7.8400 0.5700 0 0 0 0</pose>
+        <pose>-7.8400 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2264,9 +2264,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c6_glass_vis">
-        <pose>-7.8400 0.5700 0.0015 0 0 0</pose>
+        <pose>-7.8400 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2286,9 +2286,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c7_frame_vis">
-        <pose>-5.6000 0.5700 0 0 0 0</pose>
+        <pose>-5.6000 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2297,9 +2297,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c7_glass_vis">
-        <pose>-5.6000 0.5700 0.0015 0 0 0</pose>
+        <pose>-5.6000 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2319,9 +2319,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c8_frame_vis">
-        <pose>-3.3600 0.5700 0 0 0 0</pose>
+        <pose>-3.3600 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2330,9 +2330,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c8_glass_vis">
-        <pose>-3.3600 0.5700 0.0015 0 0 0</pose>
+        <pose>-3.3600 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2352,9 +2352,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c9_frame_vis">
-        <pose>-1.1200 0.5700 0 0 0 0</pose>
+        <pose>-1.1200 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2363,9 +2363,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c9_glass_vis">
-        <pose>-1.1200 0.5700 0.0015 0 0 0</pose>
+        <pose>-1.1200 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2385,9 +2385,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c10_frame_vis">
-        <pose>1.1200 0.5700 0 0 0 0</pose>
+        <pose>1.1200 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2396,9 +2396,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c10_glass_vis">
-        <pose>1.1200 0.5700 0.0015 0 0 0</pose>
+        <pose>1.1200 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2418,9 +2418,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c11_frame_vis">
-        <pose>3.3600 0.5700 0 0 0 0</pose>
+        <pose>3.3600 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2429,9 +2429,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c11_glass_vis">
-        <pose>3.3600 0.5700 0.0015 0 0 0</pose>
+        <pose>3.3600 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2451,9 +2451,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c12_frame_vis">
-        <pose>5.6000 0.5700 0 0 0 0</pose>
+        <pose>5.6000 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2462,9 +2462,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c12_glass_vis">
-        <pose>5.6000 0.5700 0.0015 0 0 0</pose>
+        <pose>5.6000 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2484,9 +2484,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c13_frame_vis">
-        <pose>7.8400 0.5700 0 0 0 0</pose>
+        <pose>7.8400 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2495,9 +2495,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c13_glass_vis">
-        <pose>7.8400 0.5700 0.0015 0 0 0</pose>
+        <pose>7.8400 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2517,9 +2517,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c14_frame_vis">
-        <pose>10.0800 0.5700 0 0 0 0</pose>
+        <pose>10.0800 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2528,9 +2528,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c14_glass_vis">
-        <pose>10.0800 0.5700 0.0015 0 0 0</pose>
+        <pose>10.0800 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2550,9 +2550,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c15_frame_vis">
-        <pose>12.3200 0.5700 0 0 0 0</pose>
+        <pose>12.3200 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2561,9 +2561,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c15_glass_vis">
-        <pose>12.3200 0.5700 0.0015 0 0 0</pose>
+        <pose>12.3200 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2583,9 +2583,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c16_frame_vis">
-        <pose>14.5600 0.5700 0 0 0 0</pose>
+        <pose>14.5600 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2594,9 +2594,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c16_glass_vis">
-        <pose>14.5600 0.5700 0.0015 0 0 0</pose>
+        <pose>14.5600 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2616,9 +2616,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c17_frame_vis">
-        <pose>16.8000 0.5700 0 0 0 0</pose>
+        <pose>16.8000 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2627,9 +2627,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c17_glass_vis">
-        <pose>16.8000 0.5700 0.0015 0 0 0</pose>
+        <pose>16.8000 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2649,9 +2649,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c18_frame_vis">
-        <pose>19.0400 0.5700 0 0 0 0</pose>
+        <pose>19.0400 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2660,9 +2660,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c18_glass_vis">
-        <pose>19.0400 0.5700 0.0015 0 0 0</pose>
+        <pose>19.0400 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2682,9 +2682,9 @@
         </surface>
       </collision>
       <visual name="panel_r3_c19_frame_vis">
-        <pose>21.2800 0.5700 0 0 0 0</pose>
+        <pose>21.2800 0.5700 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2693,9 +2693,9 @@
         </material>
       </visual>
       <visual name="panel_r3_c19_glass_vis">
-        <pose>21.2800 0.5700 0.0015 0 0 0</pose>
+        <pose>21.2800 0.5700 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2715,9 +2715,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c0_frame_vis">
-        <pose>-21.2800 1.7100 0 0 0 0</pose>
+        <pose>-21.2800 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2726,9 +2726,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c0_glass_vis">
-        <pose>-21.2800 1.7100 0.0015 0 0 0</pose>
+        <pose>-21.2800 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2748,9 +2748,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c1_frame_vis">
-        <pose>-19.0400 1.7100 0 0 0 0</pose>
+        <pose>-19.0400 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2759,9 +2759,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c1_glass_vis">
-        <pose>-19.0400 1.7100 0.0015 0 0 0</pose>
+        <pose>-19.0400 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2781,9 +2781,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c2_frame_vis">
-        <pose>-16.8000 1.7100 0 0 0 0</pose>
+        <pose>-16.8000 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2792,9 +2792,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c2_glass_vis">
-        <pose>-16.8000 1.7100 0.0015 0 0 0</pose>
+        <pose>-16.8000 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2814,9 +2814,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c3_frame_vis">
-        <pose>-14.5600 1.7100 0 0 0 0</pose>
+        <pose>-14.5600 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2825,9 +2825,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c3_glass_vis">
-        <pose>-14.5600 1.7100 0.0015 0 0 0</pose>
+        <pose>-14.5600 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2847,9 +2847,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c4_frame_vis">
-        <pose>-12.3200 1.7100 0 0 0 0</pose>
+        <pose>-12.3200 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2858,9 +2858,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c4_glass_vis">
-        <pose>-12.3200 1.7100 0.0015 0 0 0</pose>
+        <pose>-12.3200 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2880,9 +2880,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c5_frame_vis">
-        <pose>-10.0800 1.7100 0 0 0 0</pose>
+        <pose>-10.0800 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2891,9 +2891,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c5_glass_vis">
-        <pose>-10.0800 1.7100 0.0015 0 0 0</pose>
+        <pose>-10.0800 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2913,9 +2913,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c6_frame_vis">
-        <pose>-7.8400 1.7100 0 0 0 0</pose>
+        <pose>-7.8400 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2924,9 +2924,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c6_glass_vis">
-        <pose>-7.8400 1.7100 0.0015 0 0 0</pose>
+        <pose>-7.8400 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2946,9 +2946,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c7_frame_vis">
-        <pose>-5.6000 1.7100 0 0 0 0</pose>
+        <pose>-5.6000 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2957,9 +2957,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c7_glass_vis">
-        <pose>-5.6000 1.7100 0.0015 0 0 0</pose>
+        <pose>-5.6000 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -2979,9 +2979,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c8_frame_vis">
-        <pose>-3.3600 1.7100 0 0 0 0</pose>
+        <pose>-3.3600 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -2990,9 +2990,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c8_glass_vis">
-        <pose>-3.3600 1.7100 0.0015 0 0 0</pose>
+        <pose>-3.3600 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3012,9 +3012,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c9_frame_vis">
-        <pose>-1.1200 1.7100 0 0 0 0</pose>
+        <pose>-1.1200 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3023,9 +3023,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c9_glass_vis">
-        <pose>-1.1200 1.7100 0.0015 0 0 0</pose>
+        <pose>-1.1200 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3045,9 +3045,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c10_frame_vis">
-        <pose>1.1200 1.7100 0 0 0 0</pose>
+        <pose>1.1200 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3056,9 +3056,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c10_glass_vis">
-        <pose>1.1200 1.7100 0.0015 0 0 0</pose>
+        <pose>1.1200 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3078,9 +3078,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c11_frame_vis">
-        <pose>3.3600 1.7100 0 0 0 0</pose>
+        <pose>3.3600 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3089,9 +3089,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c11_glass_vis">
-        <pose>3.3600 1.7100 0.0015 0 0 0</pose>
+        <pose>3.3600 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3111,9 +3111,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c12_frame_vis">
-        <pose>5.6000 1.7100 0 0 0 0</pose>
+        <pose>5.6000 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3122,9 +3122,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c12_glass_vis">
-        <pose>5.6000 1.7100 0.0015 0 0 0</pose>
+        <pose>5.6000 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3144,9 +3144,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c13_frame_vis">
-        <pose>7.8400 1.7100 0 0 0 0</pose>
+        <pose>7.8400 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3155,9 +3155,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c13_glass_vis">
-        <pose>7.8400 1.7100 0.0015 0 0 0</pose>
+        <pose>7.8400 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3177,9 +3177,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c14_frame_vis">
-        <pose>10.0800 1.7100 0 0 0 0</pose>
+        <pose>10.0800 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3188,9 +3188,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c14_glass_vis">
-        <pose>10.0800 1.7100 0.0015 0 0 0</pose>
+        <pose>10.0800 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3210,9 +3210,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c15_frame_vis">
-        <pose>12.3200 1.7100 0 0 0 0</pose>
+        <pose>12.3200 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3221,9 +3221,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c15_glass_vis">
-        <pose>12.3200 1.7100 0.0015 0 0 0</pose>
+        <pose>12.3200 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3243,9 +3243,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c16_frame_vis">
-        <pose>14.5600 1.7100 0 0 0 0</pose>
+        <pose>14.5600 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3254,9 +3254,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c16_glass_vis">
-        <pose>14.5600 1.7100 0.0015 0 0 0</pose>
+        <pose>14.5600 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3276,9 +3276,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c17_frame_vis">
-        <pose>16.8000 1.7100 0 0 0 0</pose>
+        <pose>16.8000 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3287,9 +3287,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c17_glass_vis">
-        <pose>16.8000 1.7100 0.0015 0 0 0</pose>
+        <pose>16.8000 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3309,9 +3309,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c18_frame_vis">
-        <pose>19.0400 1.7100 0 0 0 0</pose>
+        <pose>19.0400 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3320,9 +3320,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c18_glass_vis">
-        <pose>19.0400 1.7100 0.0015 0 0 0</pose>
+        <pose>19.0400 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3342,9 +3342,9 @@
         </surface>
       </collision>
       <visual name="panel_r4_c19_frame_vis">
-        <pose>21.2800 1.7100 0 0 0 0</pose>
+        <pose>21.2800 1.7100 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3353,9 +3353,9 @@
         </material>
       </visual>
       <visual name="panel_r4_c19_glass_vis">
-        <pose>21.2800 1.7100 0.0015 0 0 0</pose>
+        <pose>21.2800 1.7100 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3375,9 +3375,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c0_frame_vis">
-        <pose>-21.2800 2.8500 0 0 0 0</pose>
+        <pose>-21.2800 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3386,9 +3386,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c0_glass_vis">
-        <pose>-21.2800 2.8500 0.0015 0 0 0</pose>
+        <pose>-21.2800 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3408,9 +3408,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c1_frame_vis">
-        <pose>-19.0400 2.8500 0 0 0 0</pose>
+        <pose>-19.0400 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3419,9 +3419,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c1_glass_vis">
-        <pose>-19.0400 2.8500 0.0015 0 0 0</pose>
+        <pose>-19.0400 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3441,9 +3441,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c2_frame_vis">
-        <pose>-16.8000 2.8500 0 0 0 0</pose>
+        <pose>-16.8000 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3452,9 +3452,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c2_glass_vis">
-        <pose>-16.8000 2.8500 0.0015 0 0 0</pose>
+        <pose>-16.8000 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3474,9 +3474,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c3_frame_vis">
-        <pose>-14.5600 2.8500 0 0 0 0</pose>
+        <pose>-14.5600 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3485,9 +3485,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c3_glass_vis">
-        <pose>-14.5600 2.8500 0.0015 0 0 0</pose>
+        <pose>-14.5600 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3507,9 +3507,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c4_frame_vis">
-        <pose>-12.3200 2.8500 0 0 0 0</pose>
+        <pose>-12.3200 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3518,9 +3518,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c4_glass_vis">
-        <pose>-12.3200 2.8500 0.0015 0 0 0</pose>
+        <pose>-12.3200 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3540,9 +3540,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c5_frame_vis">
-        <pose>-10.0800 2.8500 0 0 0 0</pose>
+        <pose>-10.0800 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3551,9 +3551,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c5_glass_vis">
-        <pose>-10.0800 2.8500 0.0015 0 0 0</pose>
+        <pose>-10.0800 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3573,9 +3573,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c6_frame_vis">
-        <pose>-7.8400 2.8500 0 0 0 0</pose>
+        <pose>-7.8400 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3584,9 +3584,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c6_glass_vis">
-        <pose>-7.8400 2.8500 0.0015 0 0 0</pose>
+        <pose>-7.8400 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3606,9 +3606,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c7_frame_vis">
-        <pose>-5.6000 2.8500 0 0 0 0</pose>
+        <pose>-5.6000 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3617,9 +3617,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c7_glass_vis">
-        <pose>-5.6000 2.8500 0.0015 0 0 0</pose>
+        <pose>-5.6000 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3639,9 +3639,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c8_frame_vis">
-        <pose>-3.3600 2.8500 0 0 0 0</pose>
+        <pose>-3.3600 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3650,9 +3650,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c8_glass_vis">
-        <pose>-3.3600 2.8500 0.0015 0 0 0</pose>
+        <pose>-3.3600 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3672,9 +3672,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c9_frame_vis">
-        <pose>-1.1200 2.8500 0 0 0 0</pose>
+        <pose>-1.1200 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3683,9 +3683,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c9_glass_vis">
-        <pose>-1.1200 2.8500 0.0015 0 0 0</pose>
+        <pose>-1.1200 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3705,9 +3705,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c10_frame_vis">
-        <pose>1.1200 2.8500 0 0 0 0</pose>
+        <pose>1.1200 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3716,9 +3716,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c10_glass_vis">
-        <pose>1.1200 2.8500 0.0015 0 0 0</pose>
+        <pose>1.1200 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3738,9 +3738,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c11_frame_vis">
-        <pose>3.3600 2.8500 0 0 0 0</pose>
+        <pose>3.3600 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3749,9 +3749,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c11_glass_vis">
-        <pose>3.3600 2.8500 0.0015 0 0 0</pose>
+        <pose>3.3600 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3771,9 +3771,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c12_frame_vis">
-        <pose>5.6000 2.8500 0 0 0 0</pose>
+        <pose>5.6000 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3782,9 +3782,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c12_glass_vis">
-        <pose>5.6000 2.8500 0.0015 0 0 0</pose>
+        <pose>5.6000 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3804,9 +3804,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c13_frame_vis">
-        <pose>7.8400 2.8500 0 0 0 0</pose>
+        <pose>7.8400 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3815,9 +3815,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c13_glass_vis">
-        <pose>7.8400 2.8500 0.0015 0 0 0</pose>
+        <pose>7.8400 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3837,9 +3837,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c14_frame_vis">
-        <pose>10.0800 2.8500 0 0 0 0</pose>
+        <pose>10.0800 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3848,9 +3848,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c14_glass_vis">
-        <pose>10.0800 2.8500 0.0015 0 0 0</pose>
+        <pose>10.0800 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3870,9 +3870,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c15_frame_vis">
-        <pose>12.3200 2.8500 0 0 0 0</pose>
+        <pose>12.3200 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3881,9 +3881,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c15_glass_vis">
-        <pose>12.3200 2.8500 0.0015 0 0 0</pose>
+        <pose>12.3200 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3903,9 +3903,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c16_frame_vis">
-        <pose>14.5600 2.8500 0 0 0 0</pose>
+        <pose>14.5600 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3914,9 +3914,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c16_glass_vis">
-        <pose>14.5600 2.8500 0.0015 0 0 0</pose>
+        <pose>14.5600 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3936,9 +3936,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c17_frame_vis">
-        <pose>16.8000 2.8500 0 0 0 0</pose>
+        <pose>16.8000 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3947,9 +3947,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c17_glass_vis">
-        <pose>16.8000 2.8500 0.0015 0 0 0</pose>
+        <pose>16.8000 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -3969,9 +3969,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c18_frame_vis">
-        <pose>19.0400 2.8500 0 0 0 0</pose>
+        <pose>19.0400 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -3980,9 +3980,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c18_glass_vis">
-        <pose>19.0400 2.8500 0.0015 0 0 0</pose>
+        <pose>19.0400 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -4002,9 +4002,9 @@
         </surface>
       </collision>
       <visual name="panel_r5_c19_frame_vis">
-        <pose>21.2800 2.8500 0 0 0 0</pose>
+        <pose>21.2800 2.8500 -0.0060 0 0 0</pose>
         <geometry>
-          <box><size>2.2000 1.1000 0.0400</size></box>
+          <box><size>2.2000 1.1000 0.0280</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -4013,9 +4013,9 @@
         </material>
       </visual>
       <visual name="panel_r5_c19_glass_vis">
-        <pose>21.2800 2.8500 0.0015 0 0 0</pose>
+        <pose>21.2800 2.8500 0.0140 0 0 0</pose>
         <geometry>
-          <box><size>2.1200 1.0200 0.0400</size></box>
+          <box><size>2.1200 1.0200 0.0120</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -4051,7 +4051,7 @@
         </material>
       </visual>
       <visual name="pillar_1_0_vis">
-        <pose>21.2800 -2.3800 0.5800 0 0 0</pose>
+        <pose>10.5900 -2.3800 0.5800 0 0 0</pose>
         <geometry>
           <cylinder><radius>0.08</radius><length>1.1600</length></cylinder>
         </geometry>
@@ -4061,7 +4061,7 @@
         </material>
       </visual>
       <visual name="pillar_1_1_vis">
-        <pose>21.2800 2.3800 0.5800 0 0 0</pose>
+        <pose>10.5900 2.3800 0.5800 0 0 0</pose>
         <geometry>
           <cylinder><radius>0.08</radius><length>1.1600</length></cylinder>
         </geometry>
@@ -4071,7 +4071,7 @@
         </material>
       </visual>
       <visual name="pillar_2_0_vis">
-        <pose>42.6600 -2.3800 0.5800 0 0 0</pose>
+        <pose>21.2800 -2.3800 0.5800 0 0 0</pose>
         <geometry>
           <cylinder><radius>0.08</radius><length>1.1600</length></cylinder>
         </geometry>
@@ -4081,6 +4081,46 @@
         </material>
       </visual>
       <visual name="pillar_2_1_vis">
+        <pose>21.2800 2.3800 0.5800 0 0 0</pose>
+        <geometry>
+          <cylinder><radius>0.08</radius><length>1.1600</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.35 0.38 0.42 1</ambient>
+          <diffuse>0.40 0.43 0.47 1</diffuse>
+        </material>
+      </visual>
+      <visual name="pillar_3_0_vis">
+        <pose>31.9700 -2.3800 0.5800 0 0 0</pose>
+        <geometry>
+          <cylinder><radius>0.08</radius><length>1.1600</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.35 0.38 0.42 1</ambient>
+          <diffuse>0.40 0.43 0.47 1</diffuse>
+        </material>
+      </visual>
+      <visual name="pillar_3_1_vis">
+        <pose>31.9700 2.3800 0.5800 0 0 0</pose>
+        <geometry>
+          <cylinder><radius>0.08</radius><length>1.1600</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.35 0.38 0.42 1</ambient>
+          <diffuse>0.40 0.43 0.47 1</diffuse>
+        </material>
+      </visual>
+      <visual name="pillar_4_0_vis">
+        <pose>42.6600 -2.3800 0.5800 0 0 0</pose>
+        <geometry>
+          <cylinder><radius>0.08</radius><length>1.1600</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.35 0.38 0.42 1</ambient>
+          <diffuse>0.40 0.43 0.47 1</diffuse>
+        </material>
+      </visual>
+      <visual name="pillar_4_1_vis">
         <pose>42.6600 2.3800 0.5800 0 0 0</pose>
         <geometry>
           <cylinder><radius>0.08</radius><length>1.1600</length></cylinder>

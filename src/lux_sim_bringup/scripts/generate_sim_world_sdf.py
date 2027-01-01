@@ -29,7 +29,12 @@ def build_sdf(cfg: dict) -> str:
     center_y = 0.0
     center_z = z_top - pthick / 2.0
 
-    # Panels placed in the PV array's local frame (so tilt_deg rotates the whole table cleanly)
+    # Panels placed in the PV array's local frame (non-overlapping frame/glass prevents Z-fighting)
+    frame_thick = pthick * 0.70
+    glass_thick = pthick - frame_thick
+    frame_z_off = -glass_thick / 2.0
+    glass_z_off = frame_thick / 2.0
+
     panel_links = []
     for r in range(rows):
         for c in range(cols):
@@ -51,9 +56,9 @@ def build_sdf(cfg: dict) -> str:
         </surface>
       </collision>
       <visual name="{name}_frame_vis">
-        <pose>{lx:.4f} {ly:.4f} 0 0 0 0</pose>
+        <pose>{lx:.4f} {ly:.4f} {frame_z_off:.4f} 0 0 0</pose>
         <geometry>
-          <box><size>{plen:.4f} {pwid:.4f} {pthick:.4f}</size></box>
+          <box><size>{plen:.4f} {pwid:.4f} {frame_thick:.4f}</size></box>
         </geometry>
         <material>
           <ambient>0.82 0.85 0.88 1</ambient>
@@ -62,9 +67,9 @@ def build_sdf(cfg: dict) -> str:
         </material>
       </visual>
       <visual name="{name}_glass_vis">
-        <pose>{lx:.4f} {ly:.4f} 0.0015 0 0 0</pose>
+        <pose>{lx:.4f} {ly:.4f} {glass_z_off:.4f} 0 0 0</pose>
         <geometry>
-          <box><size>{glass_len:.4f} {glass_wid:.4f} {pthick:.4f}</size></box>
+          <box><size>{glass_len:.4f} {glass_wid:.4f} {glass_thick:.4f}</size></box>
         </geometry>
         <material>
           <ambient>0.06 0.15 0.36 1</ambient>
@@ -73,10 +78,17 @@ def build_sdf(cfg: dict) -> str:
         </material>
       </visual>''')
 
-    # Support pillars under the table
+    # Support pillars evenly spaced along the array length
     pillar_links = []
     pillar_h = max(0.2, z_top - pthick)
-    for idx_x, px in enumerate([start_x + 1.0, center_x, start_x + total_len - 1.0]):
+    num_pillar_cols = max(3, int(total_len // 10.0) + 1)
+    x_start_p = start_x + 1.0
+    x_end_p = start_x + total_len - 1.0
+    pillar_xs = [
+        x_start_p + i * (x_end_p - x_start_p) / (num_pillar_cols - 1)
+        for i in range(num_pillar_cols)
+    ]
+    for idx_x, px in enumerate(pillar_xs):
         for idx_y, py in enumerate([-total_wid * 0.35, total_wid * 0.35]):
             pillar_links.append(f'''
       <visual name="pillar_{idx_x}_{idx_y}_vis">

@@ -93,7 +93,12 @@ class SimWorldVisualizerNode(Node):
             m.color.r, m.color.g, m.color.b, m.color.a = rgba
             return m
 
-        # Individual panels: silver aluminum frame + dark-blue solar glass
+        # Individual panels: non-overlapping silver frame base + dark-blue solar glass top (prevents Z-fighting)
+        frame_thick = pthick * 0.70          # bottom 70% (28 mm)
+        glass_thick = pthick - frame_thick   # top 30% (12 mm), flush with physical z_top
+        frame_z_off = -glass_thick / 2.0
+        glass_z_off = frame_thick / 2.0
+
         for r in range(rows):
             for c in range(cols):
                 lx = -total_len / 2.0 + plen / 2.0 + c * (plen + gap)
@@ -102,27 +107,43 @@ class SimWorldVisualizerNode(Node):
                 wy = ly * math.cos(tilt_rad)
                 wz = center_z + ly * math.sin(tilt_rad)
 
-                # Outer silver frame
+                # Outer silver aluminum frame (sits cleanly underneath glass, zero coplanar overlap)
                 arr.markers.append(
-                    make_box('pv_frames', wx, wy, wz, plen, pwid, pthick, (0.82, 0.85, 0.88, 1.0))
+                    make_box(
+                        'pv_frames',
+                        wx,
+                        wy,
+                        wz + frame_z_off,
+                        plen,
+                        pwid,
+                        frame_thick,
+                        (0.82, 0.85, 0.88, 1.0),
+                    )
                 )
-                # Inner dark-blue glass (slightly raised visually so frame border is crisp)
+                # Inner dark-blue glass (12 mm proud above frame top face -> zero Z-fighting at any distance)
                 arr.markers.append(
                     make_box(
                         'pv_glass',
                         wx,
                         wy,
-                        wz + 0.002,
+                        wz + glass_z_off,
                         plen - 2.0 * border,
                         pwid - 2.0 * border,
-                        pthick,
+                        glass_thick,
                         (0.07, 0.18, 0.45, 1.0),
                     )
                 )
 
-        # Support pillars
+        # Support pillars evenly spaced along the array length
         pillar_h = max(0.2, z_top - pthick)
-        for px in [start_x + 1.0, center_x, start_x + total_len - 1.0]:
+        num_pillar_cols = max(3, int(total_len // 10.0) + 1)
+        x_start_p = start_x + 1.0
+        x_end_p = start_x + total_len - 1.0
+        pillar_xs = [
+            x_start_p + i * (x_end_p - x_start_p) / (num_pillar_cols - 1)
+            for i in range(num_pillar_cols)
+        ]
+        for px in pillar_xs:
             for py in [-total_wid * 0.35, total_wid * 0.35]:
                 m = Marker()
                 m.header.frame_id = 'map'
@@ -159,18 +180,18 @@ class SimWorldVisualizerNode(Node):
             m.pose.orientation.w = 1.0
             arr.markers.append(m)
 
-        # Row label text
+        # Row label text (placed off to the side so it never overlaps the robot)
         txt = Marker()
         txt.header.frame_id = 'map'
         txt.ns = 'pv_labels'
         txt.id = mid
         txt.type = Marker.TEXT_VIEW_FACING
         txt.action = Marker.ADD
-        txt.pose.position.x = start_x - 0.6
-        txt.pose.position.y = 0.0
-        txt.pose.position.z = z_top + 0.5
+        txt.pose.position.x = start_x - 1.8
+        txt.pose.position.y = -total_wid / 2.0 - 0.8
+        txt.pose.position.z = z_top + 0.6
         txt.pose.orientation.w = 1.0
-        txt.scale.z = 0.35
+        txt.scale.z = 0.45
         txt.color.r, txt.color.g, txt.color.b, txt.color.a = (1.0, 1.0, 1.0, 0.95)
         txt.text = f'PV_ROW_01 ({cols}x{rows}, tilt={pv["tilt_deg"]}deg)'
         arr.markers.append(txt)
