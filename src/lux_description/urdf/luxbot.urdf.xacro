@@ -250,11 +250,11 @@
       </visual>
     </link>
 
-    <!-- Local +X points straight downward (pitch = +pi/2) -->
+    <!-- Local +X points straight downward (pitch = +pi/2), mounted at z=0.18m for clean near-clip -->
     <joint name="drop_${name}_joint" type="fixed">
       <parent link="base_footprint"/>
       <child link="drop_${name}_link"/>
-      <origin xyz="${x_pos} ${y_pos} 0.10" rpy="0 ${pi/2} 0"/>
+      <origin xyz="${x_pos} ${y_pos} 0.18" rpy="0 ${pi/2} 0"/>
     </joint>
 
     <gazebo reference="drop_${name}_link">
@@ -266,14 +266,14 @@
         <lidar>
           <scan>
             <horizontal>
-              <samples>1</samples>
+              <samples>3</samples>
               <resolution>1</resolution>
-              <min_angle>0.0</min_angle>
-              <max_angle>0.0</max_angle>
+              <min_angle>-0.02</min_angle>
+              <max_angle>0.02</max_angle>
             </horizontal>
           </scan>
           <range>
-            <min>0.02</min>
+            <min>0.05</min>
             <max>3.0</max>
             <resolution>0.005</resolution>
           </range>
