@@ -3,13 +3,17 @@
 <package format="3">
   <name>lux_planning_control</name>
   <version>0.1.0</version>
-  <description>Coverage path planning and hybrid motion control for LuxBot.</description>
+  <description>Boustrophedon coverage path planning and trajectory tracking control for LuxBot.</description>
   <maintainer email="dev@luxbot.local">LuxBot Team</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
   <depend>rclcpp</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>tf2</depend>
   <depend>lux_interfaces</depend>
 
   <export>

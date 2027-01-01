@@ -3,13 +3,18 @@
 <package format="3">
   <name>lux_localization</name>
   <version>0.1.0</version>
-  <description>RTK, IMU, odometry, and vision-edge fusion localization for LuxBot.</description>
+  <description>Dual-antenna RTK, IMU, and wheel odometry fusion localization for LuxBot.</description>
   <maintainer email="dev@luxbot.local">LuxBot Team</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
   <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
   <depend>lux_interfaces</depend>
 
   <export>

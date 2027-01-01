@@ -48,6 +48,24 @@
       "topics": {
         "/sim/world_markers": {
           "visible": true
+        },
+        "/map/boundary": {
+          "visible": true,
+          "color": "#facc15ff"
+        },
+        "/map/work_area": {
+          "visible": true,
+          "color": "#38bdf8ff"
+        },
+        "/plan/coverage_path": {
+          "visible": true,
+          "gradient": ["#22c55eff", "#4ade80ff"],
+          "lineWidth": 0.08
+        },
+        "/localization/path": {
+          "visible": true,
+          "gradient": ["#f97316ff", "#fb923cff"],
+          "lineWidth": 0.10
         }
       }
     },

@@ -3,11 +3,14 @@
 <package format="3">
   <name>lux_map_server</name>
   <version>0.1.0</version>
-  <description>RTK waypoint map management and vision refinement for LuxBot.</description>
+  <description>RTK waypoint map recorder and GeoJSON/ENU map server for LuxBot.</description>
   <maintainer email="dev@luxbot.local">LuxBot Team</maintainer>
   <license>Apache-2.0</license>
 
   <depend>rclpy</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>std_srvs</depend>
   <depend>lux_interfaces</depend>
 
   <export>
