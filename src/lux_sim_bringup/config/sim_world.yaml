@@ -10,7 +10,7 @@ world:
 pv_array:
   tilt_deg: 0.0
   table_height_m: 1.20
-  rows: 4                  # along Y axis (4 * 1.10 + 3 * 0.04 = 4.52 m wide)
+  rows: 20                 # along Y axis (20 * 1.10 + 19 * 0.04 = 22.76 m wide)
   cols: 6                  # along X axis (6 * 2.20 + 5 * 0.04 = 13.40 m long)
   panel_length_m: 2.20     # along X
   panel_width_m: 1.10      # along Y

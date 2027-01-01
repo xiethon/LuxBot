@@ -3,10 +3,10 @@
     "3D!lux_3d": {
       "cameraState": {
         "perspective": true,
-        "distance": 12.0,
-        "phi": 60.0,
+        "distance": 26.0,
+        "phi": 55.0,
         "thetaOffset": 45.0,
-        "targetOffset": [4.0, 0.0, 1.2],
+        "targetOffset": [5.5, 0.0, 1.2],
         "target": [0.0, 0.0, 0.0],
         "targetOrientation": [0.0, 0.0, 0.0, 1.0],
         "fovy": 45.0,
@@ -17,8 +17,8 @@
       "followTf": "map",
       "scene": {
         "transforms": {
-          "showLabel": true,
-          "axisScale": 0.4
+          "showLabel": false,
+          "axisScale": 0.2
         }
       },
       "layers": {
