@@ -44,11 +44,15 @@ from launch_xml.launch_description_sources import XMLLaunchDescriptionSource
 def generate_launch_description():
     sim_share = get_package_share_directory('lux_sim_bringup')
     desc_share = get_package_share_directory('lux_description')
+    loc_share = get_package_share_directory('lux_localization')
+    plan_share = get_package_share_directory('lux_planning_control')
     foxglove_share = get_package_share_directory('foxglove_bridge')
 
     world_file = os.path.join(sim_share, 'worlds', 'solar_farm.sdf')
     bridge_cfg = os.path.join(sim_share, 'config', 'gz_ros_bridge.yaml')
     world_cfg_file = os.path.join(sim_share, 'config', 'sim_world.yaml')
+    loc_cfg_file = os.path.join(loc_share, 'config', 'localization.yaml')
+    plan_cfg_file = os.path.join(plan_share, 'config', 'planning_control.yaml')
 
     with open(world_cfg_file, 'r', encoding='utf-8') as f:
         world_cfg = yaml.safe_load(f)
@@ -153,16 +157,16 @@ def generate_launch_description():
         package='lux_localization',
         executable='localization_node',
         name='lux_localization_node',
-        parameters=[{
-            'use_sim_time': True,
-            'origin_lat': origin_lat,
-            'origin_lon': origin_lon,
-            'origin_alt': origin_alt,
-            'table_height_m': table_z,
-            'lever_arm_x': 0.30,
-            'lever_arm_y': 0.00,
-            'lever_arm_z': 0.40,
-        }],
+        parameters=[
+            loc_cfg_file,
+            {
+                'use_sim_time': True,
+                'origin_lat': origin_lat,
+                'origin_lon': origin_lon,
+                'origin_alt': origin_alt,
+                'table_height_m': table_z,
+            },
+        ],
         output='screen',
     )
 
@@ -184,7 +188,7 @@ def generate_launch_description():
         package='lux_planning_control',
         executable='planning_control_node',
         name='lux_planning_control_node',
-        parameters=[{'use_sim_time': True}],
+        parameters=[plan_cfg_file, {'use_sim_time': True}],
         output='screen',
     )
 

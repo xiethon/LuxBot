@@ -87,9 +87,9 @@ public:
     trail_pub_ = this->create_publisher<nav_msgs::msg::Path>("/localization/path", 10);
     trail_msg_.header.frame_id = "map";
 
-    // Broadcast map -> odom & global pose at 30 Hz
-    timer_ = this->create_wall_timer(
-      std::chrono::milliseconds(33),
+    // Broadcast map -> odom & global pose at 30 Hz (bound to ROS clock for sim/real consistency)
+    timer_ = rclcpp::create_timer(
+      this, this->get_clock(), rclcpp::Duration(std::chrono::milliseconds(33)),
       std::bind(&LocalizationNode::publishEstimate, this));
 
     RCLCPP_INFO(

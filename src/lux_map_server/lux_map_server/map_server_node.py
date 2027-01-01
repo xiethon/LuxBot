@@ -12,7 +12,6 @@ Supports two workflows:
 """
 
 import json
-import math
 from pathlib import Path
 from typing import List, Tuple
 import yaml

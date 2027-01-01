@@ -1,2 +1,13 @@
 lux_planning_control_node:
-  ros__parameters: {}
+  ros__parameters:
+    # Boustrophedon coverage geometry
+    brush_width_m: 0.82
+    overlap_ratio: 0.15
+    # Trajectory tracking & zero-radius turn tuning
+    cruise_speed_mps: 0.38
+    turn_approach_speed_mps: 0.18
+    max_angular_rps: 0.55
+    waypoint_tol_m: 0.18
+    align_enter_rad: 0.30
+    align_exit_rad: 0.08
+    kp_yaw: 1.6

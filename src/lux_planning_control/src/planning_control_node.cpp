@@ -93,12 +93,12 @@ public:
       "/planning/stop_cleaning",
       std::bind(&PlanningControlNode::stopCb, this, std::placeholders::_1, std::placeholders::_2));
 
-    ctrl_timer_ = this->create_wall_timer(
-      std::chrono::milliseconds(50),  // 20 Hz control loop
+    ctrl_timer_ = rclcpp::create_timer(
+      this, this->get_clock(), rclcpp::Duration(std::chrono::milliseconds(50)),  // 20 Hz control loop
       std::bind(&PlanningControlNode::controlLoop, this));
 
-    path_timer_ = this->create_wall_timer(
-      std::chrono::seconds(1),
+    path_timer_ = rclcpp::create_timer(
+      this, this->get_clock(), rclcpp::Duration(std::chrono::seconds(1)),
       std::bind(&PlanningControlNode::publishPath, this));
 
     RCLCPP_INFO(
@@ -187,13 +187,24 @@ private:
     path.header.stamp = this->get_clock()->now();
     path.header.frame_id = "map";
     path.poses.reserve(waypoints_.size());
-    for (const auto & wp : waypoints_) {
+    double last_yaw = 0.0;
+    for (size_t i = 0; i < waypoints_.size(); ++i) {
+      const auto & wp = waypoints_[i];
+      if (i + 1 < waypoints_.size()) {
+        last_yaw = std::atan2(waypoints_[i + 1].y - wp.y, waypoints_[i + 1].x - wp.x);
+      }
+      tf2::Quaternion q;
+      q.setRPY(0.0, 0.0, last_yaw);
+
       geometry_msgs::msg::PoseStamped ps;
       ps.header = path.header;
       ps.pose.position.x = wp.x;
       ps.pose.position.y = wp.y;
       ps.pose.position.z = path_z_ + 0.03;
-      ps.pose.orientation.w = 1.0;
+      ps.pose.orientation.x = q.x();
+      ps.pose.orientation.y = q.y();
+      ps.pose.orientation.z = q.z();
+      ps.pose.orientation.w = q.w();
       path.poses.push_back(ps);
     }
     path_pub_->publish(path);

@@ -3,13 +3,14 @@
 
 Mirrors the real safety MCU contract:
   - Subscribes to upper-level velocity commands (/cmd_vel_nav)
-  - Monitors 4-corner downward drop sensors (/drop/{fl,fr,rl,rr}/scan) and /imu/data
+  - Monitors 4-corner 5x5 2D ToF drop sensors (/drop/{fl,fr,rl,rr}/points) and /imu/data
   - Publishes safe vetted commands to chassis (/cmd_vel) at 50 Hz (<= 20 ms E-stop latency)
   - Publishes hardware safety diagnostics on /safety/status at 20 Hz
 
 Safety interlock rules:
-  - If FL or FR drop sensor > drop_threshold_m -> block forward motion (v > 0), allow slow reverse escape
-  - If RL or RR drop sensor > drop_threshold_m -> block reverse motion (v < 0), allow slow forward escape
+  - Fail-safe startup: stay locked (WAIT_SENSORS) until all 4 drop ToF sensors deliver valid data
+  - If FL or FR drop sensor > drop_trigger_m -> block forward motion (v > 0), allow slow reverse escape
+  - If RL or RR drop sensor > drop_trigger_m -> block reverse motion (v < 0), allow slow forward escape
   - If both ends blocked or tilt > max_tilt_deg -> full E-stop (v = 0, w = 0)
   - If upper command stream times out (> watchdog_timeout_s) -> stop cleanly
 """
@@ -58,7 +59,7 @@ class SimSafetyMcuNode(Node):
 
         self.latest_cmd = Twist()
         self.last_cmd_time_ns = 0
-        self.prev_reason = 'OK'
+        self.prev_reason = 'WAIT_SENSORS'
         self.latest_status: SafetyStatus = SafetyStatus()
 
         # Subscriptions
@@ -180,7 +181,11 @@ class SimSafetyMcuNode(Node):
         st.pitch_deg = float(self.pitch_deg)
         st.roll_deg = float(self.roll_deg)
 
+        sensors_ready = all(self.drop_received.values())
+
         reasons = []
+        if not sensors_ready:
+            reasons.append('WAIT_SENSORS')
         if st.tilt_overlimit:
             reasons.append('TILT_OVERLIMIT')
         if st.front_blocked:
@@ -203,12 +208,12 @@ class SimSafetyMcuNode(Node):
                     f'rl={self.drop_ranges["rl"]:.2f}, rr={self.drop_ranges["rr"]:.2f} m)'
                 )
             else:
-                self.get_logger().info('[SAFETY CLEAR] Back on panel surface.')
+                self.get_logger().info('[SAFETY CLEAR] All 4 drop ToF sensors online and on panel surface.')
             self.prev_reason = st.reason
 
         out = Twist()
-        if st.watchdog_timeout or st.tilt_overlimit:
-            # Zero output on watchdog timeout or excessive tilt
+        if st.watchdog_timeout or st.tilt_overlimit or not all(self.drop_received.values()):
+            # Fail-safe zero output until all drop sensors report in, or on watchdog/tilt fault
             self.cmd_pub.publish(out)
             return
 

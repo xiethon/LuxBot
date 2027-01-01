@@ -1,2 +1,9 @@
 lux_localization_node:
-  ros__parameters: {}
+  ros__parameters:
+    # Main RTK antenna offset from base_footprint (meters)
+    lever_arm_x: 0.30
+    lever_arm_y: 0.00
+    lever_arm_z: 0.40
+    # Complementary filter gains under different RTK solution qualities
+    fixed_gain: 0.30
+    float_gain: 0.02
