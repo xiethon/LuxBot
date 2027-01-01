@@ -29,14 +29,18 @@ class SimSafetyMcuNode(Node):
     def __init__(self) -> None:
         super().__init__('sim_safety_mcu_node')
 
-        self.declare_parameter('drop_threshold_m', 0.35)
-        self.declare_parameter('max_tilt_deg', 35.0)
+        self.declare_parameter('drop_trigger_m', 0.25)
+        self.declare_parameter('drop_clear_m', 0.21)
+        self.declare_parameter('clear_confirm_cycles', 10)  # 10 cycles @ 50Hz = 0.20s stable clear
+        self.declare_parameter('max_tilt_deg', 30.0)
         self.declare_parameter('watchdog_timeout_s', 0.6)
-        self.declare_parameter('escape_speed_mps', 0.20)
-        self.declare_parameter('max_linear_mps', 0.60)
-        self.declare_parameter('max_angular_rps', 1.00)
+        self.declare_parameter('escape_speed_mps', 0.18)
+        self.declare_parameter('max_linear_mps', 0.45)
+        self.declare_parameter('max_angular_rps', 0.80)
 
-        self.drop_threshold_m = float(self.get_parameter('drop_threshold_m').value)
+        self.drop_trigger_m = float(self.get_parameter('drop_trigger_m').value)
+        self.drop_clear_m = float(self.get_parameter('drop_clear_m').value)
+        self.clear_confirm_cycles = int(self.get_parameter('clear_confirm_cycles').value)
         self.max_tilt_deg = float(self.get_parameter('max_tilt_deg').value)
         self.watchdog_timeout_s = float(self.get_parameter('watchdog_timeout_s').value)
         self.escape_speed_mps = float(self.get_parameter('escape_speed_mps').value)
@@ -46,12 +50,15 @@ class SimSafetyMcuNode(Node):
         # Latest sensor states (initialize conservatively to safe nominal 0.18 m until first scan arrives)
         self.drop_ranges: Dict[str, float] = {'fl': 0.18, 'fr': 0.18, 'rl': 0.18, 'rr': 0.18}
         self.drop_received: Dict[str, bool] = {'fl': False, 'fr': False, 'rl': False, 'rr': False}
+        self.drop_latched: Dict[str, bool] = {'fl': False, 'fr': False, 'rl': False, 'rr': False}
+        self.clear_counters: Dict[str, int] = {'fl': 0, 'fr': 0, 'rl': 0, 'rr': 0}
         self.roll_deg = 0.0
         self.pitch_deg = 0.0
 
         self.latest_cmd = Twist()
         self.last_cmd_time_ns = 0
         self.prev_reason = 'OK'
+        self.latest_status: SafetyStatus = SafetyStatus()
 
         # Subscriptions
         self.create_subscription(Twist, '/cmd_vel_nav', self._cmd_cb, 10)
@@ -73,8 +80,9 @@ class SimSafetyMcuNode(Node):
         self.status_timer = self.create_timer(0.05, self._publish_status)
 
         self.get_logger().info(
-            f'sim_safety_mcu_node active: drop_threshold={self.drop_threshold_m:.2f}m, '
-            f'watchdog={self.watchdog_timeout_s:.2f}s (sub=/cmd_vel_nav -> pub=/cmd_vel).'
+            f'sim_safety_mcu_node active: trigger={self.drop_trigger_m:.2f}m, '
+            f'clear={self.drop_clear_m:.2f}m, watchdog={self.watchdog_timeout_s:.2f}s '
+            '(sub=/cmd_vel_nav -> pub=/cmd_vel).'
         )
 
     def _cmd_cb(self, msg: Twist) -> None:
@@ -110,10 +118,25 @@ class SimSafetyMcuNode(Node):
         st.header.stamp = self.get_clock().now().to_msg()
         st.header.frame_id = 'base_footprint'
 
-        st.drop_fl_triggered = self.drop_ranges['fl'] > self.drop_threshold_m
-        st.drop_fr_triggered = self.drop_ranges['fr'] > self.drop_threshold_m
-        st.drop_rl_triggered = self.drop_ranges['rl'] > self.drop_threshold_m
-        st.drop_rr_triggered = self.drop_ranges['rr'] > self.drop_threshold_m
+        # Update hysteresis latch per corner so sensor bounce never prematurely unlocks brakes
+        for c in ('fl', 'fr', 'rl', 'rr'):
+            r = self.drop_ranges[c]
+            if r > self.drop_trigger_m:
+                self.drop_latched[c] = True
+                self.clear_counters[c] = 0
+            elif self.drop_latched[c]:
+                if r < self.drop_clear_m:
+                    self.clear_counters[c] += 1
+                    if self.clear_counters[c] >= self.clear_confirm_cycles:
+                        self.drop_latched[c] = False
+                        self.clear_counters[c] = 0
+                else:
+                    self.clear_counters[c] = 0
+
+        st.drop_fl_triggered = self.drop_latched['fl']
+        st.drop_fr_triggered = self.drop_latched['fr']
+        st.drop_rl_triggered = self.drop_latched['rl']
+        st.drop_rr_triggered = self.drop_latched['rr']
 
         st.front_blocked = st.drop_fl_triggered or st.drop_fr_triggered
         st.rear_blocked = st.drop_rl_triggered or st.drop_rr_triggered
@@ -146,6 +169,7 @@ class SimSafetyMcuNode(Node):
 
     def _control_loop(self) -> None:
         st = self._evaluate_safety()
+        self.latest_status = st
 
         if st.reason != self.prev_reason:
             if st.estop_active:
@@ -189,7 +213,8 @@ class SimSafetyMcuNode(Node):
         self.cmd_pub.publish(out)
 
     def _publish_status(self) -> None:
-        self.status_pub.publish(self._evaluate_safety())
+        if self.latest_status.reason:
+            self.status_pub.publish(self.latest_status)
 
 
 def main(args=None) -> None:

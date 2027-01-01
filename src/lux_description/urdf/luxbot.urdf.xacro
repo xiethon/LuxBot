@@ -251,7 +251,7 @@
     </link>
 
     <!-- Local +X points straight downward (pitch = +pi/2), rotated 45 deg around ray axis so the
-         5-ray ToF cone (~7.3 cm footprint) spans > 4 cm panel gaps along BOTH X and Y without false stops -->
+         5-ray ToF cone (~4.2 cm projection on X & Y) spans 4 cm panel gaps without delaying cliff detection -->
     <joint name="drop_${name}_joint" type="fixed">
       <parent link="base_footprint"/>
       <child link="drop_${name}_link"/>
@@ -261,7 +261,7 @@
     <gazebo reference="drop_${name}_link">
       <sensor name="drop_${name}_sensor" type="gpu_lidar">
         <always_on>true</always_on>
-        <update_rate>15</update_rate>
+        <update_rate>25</update_rate>
         <topic>/drop/${name}/scan</topic>
         <gz_frame_id>drop_${name}_link</gz_frame_id>
         <lidar>
@@ -269,8 +269,8 @@
             <horizontal>
               <samples>5</samples>
               <resolution>1</resolution>
-              <min_angle>-0.20</min_angle>
-              <max_angle>0.20</max_angle>
+              <min_angle>-0.165</min_angle>
+              <max_angle>0.165</max_angle>
             </horizontal>
           </scan>
           <range>
@@ -283,10 +283,11 @@
     </gazebo>
   </xacro:macro>
 
+  <!-- Symmetric 27 cm lead distance ahead of front & rear wheels for emergency braking margin -->
   <xacro:drop_sensor name="fl" x_pos="0.55"  y_pos="0.35"/>
   <xacro:drop_sensor name="fr" x_pos="0.55"  y_pos="-0.35"/>
-  <xacro:drop_sensor name="rl" x_pos="-0.46" y_pos="0.35"/>
-  <xacro:drop_sensor name="rr" x_pos="-0.46" y_pos="-0.35"/>
+  <xacro:drop_sensor name="rl" x_pos="-0.55" y_pos="0.35"/>
+  <xacro:drop_sensor name="rr" x_pos="-0.55" y_pos="-0.35"/>
 
   <!-- ===================== Gazebo Harmonic Drive & Joint State Plugins ===================== -->
   <gazebo>
@@ -297,10 +298,10 @@
       <right_joint>rear_right_wheel_joint</right_joint>
       <wheel_separation>${wheel_y_offset * 2.0}</wheel_separation>
       <wheel_radius>${wheel_radius}</wheel_radius>
-      <max_linear_acceleration>1.0</max_linear_acceleration>
-      <min_linear_acceleration>-1.5</min_linear_acceleration>
-      <max_angular_acceleration>2.0</max_angular_acceleration>
-      <min_angular_acceleration>-2.0</min_angular_acceleration>
+      <max_linear_acceleration>1.5</max_linear_acceleration>
+      <min_linear_acceleration>-4.5</min_linear_acceleration>
+      <max_angular_acceleration>3.0</max_angular_acceleration>
+      <min_angular_acceleration>-3.0</min_angular_acceleration>
       <odom_publish_frequency>50</odom_publish_frequency>
       <topic>/cmd_vel</topic>
       <odom_topic>/odom</odom_topic>
