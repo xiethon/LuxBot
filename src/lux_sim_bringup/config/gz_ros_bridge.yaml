@@ -40,14 +40,14 @@
   gz_type_name: "gz.msgs.IMU"
   direction: "GZ_TO_ROS"
 
-# 4. Dual-Antenna RTK GNSS
-- ros_topic_name: "/gnss/main/fix"
+# 4. Dual-Antenna RTK GNSS (raw -> conditioned by sim_rtk_injector_node)
+- ros_topic_name: "/gnss/main/fix_raw"
   gz_topic_name: "/gnss/main/fix"
   ros_type_name: "sensor_msgs/msg/NavSatFix"
   gz_type_name: "gz.msgs.NavSat"
   direction: "GZ_TO_ROS"
 
-- ros_topic_name: "/gnss/aux/fix"
+- ros_topic_name: "/gnss/aux/fix_raw"
   gz_topic_name: "/gnss/aux/fix"
   ros_type_name: "sensor_msgs/msg/NavSatFix"
   gz_type_name: "gz.msgs.NavSat"

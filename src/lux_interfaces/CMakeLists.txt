@@ -7,6 +7,10 @@ find_package(rosidl_default_generators REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/SystemStatus.msg"
+  "msg/SafetyStatus.msg"
+  "msg/GnssHeading.msg"
+  "msg/PanelEdgeObservation.msg"
+  "srv/SetRtkFaultMode.srv"
   DEPENDENCIES std_msgs
 )
 

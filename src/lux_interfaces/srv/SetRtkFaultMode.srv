@@ -1,0 +1,7 @@
+# Service to switch simulated RTK quality / inject faults at runtime
+# mode: "FIXED" | "FLOAT" | "SINGLE" | "LOST"
+string mode
+float64 extra_noise_m      # Optional horizontal noise override (<= 0 uses mode default)
+---
+bool success
+string message

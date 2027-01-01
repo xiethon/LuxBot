@@ -1,0 +1,208 @@
+#!/usr/bin/env python3
+"""Simulated hardware-independent Safety MCU node for LuxBot.
+
+Mirrors the real safety MCU contract:
+  - Subscribes to upper-level velocity commands (/cmd_vel_nav)
+  - Monitors 4-corner downward drop sensors (/drop/{fl,fr,rl,rr}/scan) and /imu/data
+  - Publishes safe vetted commands to chassis (/cmd_vel) at 50 Hz (<= 20 ms E-stop latency)
+  - Publishes hardware safety diagnostics on /safety/status at 20 Hz
+
+Safety interlock rules:
+  - If FL or FR drop sensor > drop_threshold_m -> block forward motion (v > 0), allow slow reverse escape
+  - If RL or RR drop sensor > drop_threshold_m -> block reverse motion (v < 0), allow slow forward escape
+  - If both ends blocked or tilt > max_tilt_deg -> full E-stop (v = 0, w = 0)
+  - If upper command stream times out (> watchdog_timeout_s) -> stop cleanly
+"""
+
+import math
+from typing import Dict
+
+from geometry_msgs.msg import Twist
+from lux_interfaces.msg import SafetyStatus
+import rclpy
+from rclpy.node import Node
+from rclpy.qos import qos_profile_sensor_data
+from sensor_msgs.msg import Imu, LaserScan
+
+
+class SimSafetyMcuNode(Node):
+    def __init__(self) -> None:
+        super().__init__('sim_safety_mcu_node')
+
+        self.declare_parameter('drop_threshold_m', 0.35)
+        self.declare_parameter('max_tilt_deg', 35.0)
+        self.declare_parameter('watchdog_timeout_s', 0.6)
+        self.declare_parameter('escape_speed_mps', 0.20)
+        self.declare_parameter('max_linear_mps', 0.60)
+        self.declare_parameter('max_angular_rps', 1.00)
+
+        self.drop_threshold_m = float(self.get_parameter('drop_threshold_m').value)
+        self.max_tilt_deg = float(self.get_parameter('max_tilt_deg').value)
+        self.watchdog_timeout_s = float(self.get_parameter('watchdog_timeout_s').value)
+        self.escape_speed_mps = float(self.get_parameter('escape_speed_mps').value)
+        self.max_linear_mps = float(self.get_parameter('max_linear_mps').value)
+        self.max_angular_rps = float(self.get_parameter('max_angular_rps').value)
+
+        # Latest sensor states (initialize conservatively to safe nominal 0.18 m until first scan arrives)
+        self.drop_ranges: Dict[str, float] = {'fl': 0.18, 'fr': 0.18, 'rl': 0.18, 'rr': 0.18}
+        self.drop_received: Dict[str, bool] = {'fl': False, 'fr': False, 'rl': False, 'rr': False}
+        self.roll_deg = 0.0
+        self.pitch_deg = 0.0
+
+        self.latest_cmd = Twist()
+        self.last_cmd_time_ns = 0
+        self.prev_reason = 'OK'
+
+        # Subscriptions
+        self.create_subscription(Twist, '/cmd_vel_nav', self._cmd_cb, 10)
+        self.create_subscription(Imu, '/imu/data', self._imu_cb, qos_profile_sensor_data)
+        for corner in ('fl', 'fr', 'rl', 'rr'):
+            self.create_subscription(
+                LaserScan,
+                f'/drop/{corner}/scan',
+                lambda msg, c=corner: self._drop_cb(msg, c),
+                qos_profile_sensor_data,
+            )
+
+        # Publishers
+        self.cmd_pub = self.create_publisher(Twist, '/cmd_vel', 10)
+        self.status_pub = self.create_publisher(SafetyStatus, '/safety/status', 10)
+
+        # 50 Hz hard-safety control loop (20 ms response) + 20 Hz status telemetry
+        self.ctrl_timer = self.create_timer(0.02, self._control_loop)
+        self.status_timer = self.create_timer(0.05, self._publish_status)
+
+        self.get_logger().info(
+            f'sim_safety_mcu_node active: drop_threshold={self.drop_threshold_m:.2f}m, '
+            f'watchdog={self.watchdog_timeout_s:.2f}s (sub=/cmd_vel_nav -> pub=/cmd_vel).'
+        )
+
+    def _cmd_cb(self, msg: Twist) -> None:
+        self.latest_cmd = msg
+        self.last_cmd_time_ns = self.get_clock().now().nanoseconds
+
+    def _drop_cb(self, msg: LaserScan, corner: str) -> None:
+        # Use minimum ray across the narrow ToF cone so 4 cm inter-panel gaps never false-trigger
+        valid = [r for r in msg.ranges if math.isfinite(r) and r >= msg.range_min]
+        if valid:
+            self.drop_ranges[corner] = min(valid)
+        else:
+            # All rays returned inf -> deep void / cliff overhang
+            self.drop_ranges[corner] = msg.range_max
+        self.drop_received[corner] = True
+
+    def _imu_cb(self, msg: Imu) -> None:
+        q = msg.orientation
+        # Roll (X-axis) and Pitch (Y-axis) from quaternion
+        sinr_cosp = 2.0 * (q.w * q.x + q.y * q.z)
+        cosr_cosp = 1.0 - 2.0 * (q.x * q.x + q.y * q.y)
+        roll = math.atan2(sinr_cosp, cosr_cosp)
+
+        sinp = 2.0 * (q.w * q.y - q.z * q.x)
+        pitch = math.copysign(math.pi / 2.0, sinp) if abs(sinp) >= 1.0 else math.asin(sinp)
+
+        self.roll_deg = math.degrees(roll)
+        self.pitch_deg = math.degrees(pitch)
+
+    def _evaluate_safety(self) -> SafetyStatus:
+        now_ns = self.get_clock().now().nanoseconds
+        st = SafetyStatus()
+        st.header.stamp = self.get_clock().now().to_msg()
+        st.header.frame_id = 'base_footprint'
+
+        st.drop_fl_triggered = self.drop_ranges['fl'] > self.drop_threshold_m
+        st.drop_fr_triggered = self.drop_ranges['fr'] > self.drop_threshold_m
+        st.drop_rl_triggered = self.drop_ranges['rl'] > self.drop_threshold_m
+        st.drop_rr_triggered = self.drop_ranges['rr'] > self.drop_threshold_m
+
+        st.front_blocked = st.drop_fl_triggered or st.drop_fr_triggered
+        st.rear_blocked = st.drop_rl_triggered or st.drop_rr_triggered
+        st.tilt_overlimit = (
+            abs(self.roll_deg) > self.max_tilt_deg or abs(self.pitch_deg) > self.max_tilt_deg
+        )
+
+        if self.last_cmd_time_ns == 0:
+            st.watchdog_timeout = True
+        else:
+            dt_s = (now_ns - self.last_cmd_time_ns) * 1e-9
+            st.watchdog_timeout = dt_s > self.watchdog_timeout_s
+
+        vals = list(self.drop_ranges.values())
+        st.min_drop_range_m = float(min(vals))
+        st.max_drop_range_m = float(max(vals))
+        st.pitch_deg = float(self.pitch_deg)
+        st.roll_deg = float(self.roll_deg)
+
+        reasons = []
+        if st.tilt_overlimit:
+            reasons.append('TILT_OVERLIMIT')
+        if st.front_blocked:
+            reasons.append('FRONT_DROPOFF')
+        if st.rear_blocked:
+            reasons.append('REAR_DROPOFF')
+        st.estop_active = bool(reasons)
+        st.reason = '+'.join(reasons) if reasons else 'OK'
+        return st
+
+    def _control_loop(self) -> None:
+        st = self._evaluate_safety()
+
+        if st.reason != self.prev_reason:
+            if st.estop_active:
+                self.get_logger().warn(
+                    f'[SAFETY INTERLOCK] {st.reason} '
+                    f'(fl={self.drop_ranges["fl"]:.2f}, fr={self.drop_ranges["fr"]:.2f}, '
+                    f'rl={self.drop_ranges["rl"]:.2f}, rr={self.drop_ranges["rr"]:.2f} m)'
+                )
+            else:
+                self.get_logger().info('[SAFETY CLEAR] Back on panel surface.')
+            self.prev_reason = st.reason
+
+        out = Twist()
+        if st.watchdog_timeout or st.tilt_overlimit:
+            # Zero output on watchdog timeout or excessive tilt
+            self.cmd_pub.publish(out)
+            return
+
+        v = max(-self.max_linear_mps, min(self.max_linear_mps, self.latest_cmd.linear.x))
+        w = max(-self.max_angular_rps, min(self.max_angular_rps, self.latest_cmd.angular.z))
+
+        if st.front_blocked and st.rear_blocked:
+            v, w = 0.0, 0.0
+        elif st.front_blocked:
+            # Front edge detected: hard-block forward motion & pivot-in-place, allow slow reverse escape
+            if v >= 0.0:
+                v, w = 0.0, 0.0
+            else:
+                v = max(-self.escape_speed_mps, v)
+                w = max(-0.25, min(0.25, w))
+        elif st.rear_blocked:
+            # Rear edge detected: hard-block reverse motion & pivot-in-place, allow slow forward escape
+            if v <= 0.0:
+                v, w = 0.0, 0.0
+            else:
+                v = min(self.escape_speed_mps, v)
+                w = max(-0.25, min(0.25, w))
+
+        out.linear.x = float(v)
+        out.angular.z = float(w)
+        self.cmd_pub.publish(out)
+
+    def _publish_status(self) -> None:
+        self.status_pub.publish(self._evaluate_safety())
+
+
+def main(args=None) -> None:
+    rclpy.init(args=args)
+    node = SimSafetyMcuNode()
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        node.destroy_node()
+        rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()

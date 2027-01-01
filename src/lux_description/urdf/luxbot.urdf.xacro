@@ -250,11 +250,12 @@
       </visual>
     </link>
 
-    <!-- Local +X points straight downward (pitch = +pi/2), mounted at z=0.18m for clean near-clip -->
+    <!-- Local +X points straight downward (pitch = +pi/2), rotated 45 deg around ray axis so the
+         5-ray ToF cone (~7.3 cm footprint) spans > 4 cm panel gaps along BOTH X and Y without false stops -->
     <joint name="drop_${name}_joint" type="fixed">
       <parent link="base_footprint"/>
       <child link="drop_${name}_link"/>
-      <origin xyz="${x_pos} ${y_pos} 0.18" rpy="0 ${pi/2} 0"/>
+      <origin xyz="${x_pos} ${y_pos} 0.18" rpy="${pi/4} ${pi/2} 0"/>
     </joint>
 
     <gazebo reference="drop_${name}_link">
@@ -266,10 +267,10 @@
         <lidar>
           <scan>
             <horizontal>
-              <samples>3</samples>
+              <samples>5</samples>
               <resolution>1</resolution>
-              <min_angle>-0.02</min_angle>
-              <max_angle>0.02</max_angle>
+              <min_angle>-0.20</min_angle>
+              <max_angle>0.20</max_angle>
             </horizontal>
           </scan>
           <range>

@@ -4,14 +4,16 @@
   ros2 launch lux_sim_bringup sim_bringup.launch.py
   ros2 launch lux_sim_bringup sim_bringup.launch.py foxglove:=false  # 关闭内置 Foxglove 桥接
 
-启动编排顺序 (7 个核心组件):
+启动编排顺序 (9 个核心组件):
   1. Gazebo Harmonic 物理世界 (solar_farm.sdf)
   2. robot_state_publisher (解析 URDF 发布 /robot_description 与静态/关节 TF)
   3. map -> odom 静态坐标变换 (将里程计原点对齐到光伏板面高度)
   4. ros_gz_bridge (Gazebo <-> ROS 2 16 路传感器与控制话题双向翻译)
   5. sim_world_visualizer_node (向 Foxglove 3D 面板同步发布与 Gazebo 0 误差对齐的光伏世界可视化)
-  6. spawn_luxbot (延迟 2.5 秒将机器人动态空投到光伏板上)
-  7. foxglove_bridge (8765 端口 WebSocket 服务，供 Mac/Windows 端 Foxglove Studio 实时可视化)
+  6. sim_safety_mcu_node (仿真独立硬件安全 MCU：拦截 /cmd_vel_nav -> 防跌落急停 -> /cmd_vel)
+  7. sim_rtk_injector_node (双天线 RTK 协方差修复、真北航向解算与 /sim/set_rtk_mode 故障注入)
+  8. spawn_luxbot (延迟 2.5 秒将机器人动态空投到光伏板上)
+  9. foxglove_bridge (8765 端口 WebSocket 服务，供 Mac/Windows 端 Foxglove Studio 实时可视化)
 """
 
 import os
@@ -155,7 +157,27 @@ def generate_launch_description():
         output='screen',
     )
 
-    # ==================== 7. 启动 Foxglove WebSocket 服务 ====================
+    # ==================== 7. 启动仿真安全 MCU (独立防跌落急停安全链) ====================
+    # 拦截上层速度指令 (/cmd_vel_nav)，结合四角防跌落探头与 IMU 倾角实时裁决后下发到底盘 (/cmd_vel)
+    sim_safety_mcu = Node(
+        package='lux_sim_bringup',
+        executable='sim_safety_mcu_node.py',
+        name='sim_safety_mcu_node',
+        parameters=[{'use_sim_time': True}],
+        output='screen',
+    )
+
+    # ==================== 8. 启动双天线 RTK 信号整形与故障注入节点 ====================
+    # 修复 Gazebo NavSat 零协方差问题，用主/副两天线解算真北航向 (/gnss/heading)，支持一键故障注入
+    sim_rtk_injector = Node(
+        package='lux_sim_bringup',
+        executable='sim_rtk_injector_node.py',
+        name='sim_rtk_injector_node',
+        parameters=[{'use_sim_time': True, 'initial_mode': 'FIXED'}],
+        output='screen',
+    )
+
+    # ==================== 9. 启动 Foxglove WebSocket 服务 ====================
     # 监听 8765 端口，供宿主机 Foxglove Studio 通过 ws://localhost:8765 (或 pv-sim.orb.local:8765) 实时接入
     foxglove_launch = IncludeLaunchDescription(
         XMLLaunchDescriptionSource(
@@ -174,6 +196,8 @@ def generate_launch_description():
         map_to_odom_tf,
         gz_bridge,
         sim_world_visualizer,
+        sim_safety_mcu,
+        sim_rtk_injector,
         spawn_robot,
         foxglove_launch,
     ])
